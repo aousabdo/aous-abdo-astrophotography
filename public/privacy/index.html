@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#050607" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" href="/favicon-32.png" sizes="32x32" />
+    <link rel="canonical" href="https://onemorephoton.com/privacy/" />
+    <meta name="description" content="Privacy policy for onemorephoton.com and the One More Photon Google Drive uploader." />
+    <title>Privacy — One More Photon</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400&family=Manrope:wght@300;400;600&family=Newsreader:opsz,wght@6..72,300;6..72,400&display=swap" />
+    <style>
+      :root { --black: #050607; --paper: #ecebe5; --soft: #aaa9a3; --blue: #92bde2; --line: rgba(255,255,255,.14);
+              --mono: 'DM Mono', monospace; --sans: 'Manrope', sans-serif; --serif: 'Newsreader', Georgia, serif; }
+      * { box-sizing: border-box; }
+      html, body { margin: 0; background: var(--black); color: var(--paper); }
+      body { font: 300 17px/1.7 var(--sans); }
+      header { padding: 28px clamp(16px, 4vw, 70px); border-bottom: 1px solid var(--line); }
+      header a { color: rgba(255,255,255,.7); text-decoration: none; font: 400 11px/1 var(--mono); letter-spacing: .11em; text-transform: uppercase; }
+      header a::before { content: ''; display: inline-block; width: 7px; height: 7px; margin-right: 12px; border-radius: 50%;
+                         background: var(--blue); box-shadow: 0 0 0 5px rgba(146,189,226,.12), 0 0 22px var(--blue); vertical-align: 1px; }
+      main { max-width: 720px; margin: 0 auto; padding: 64px 16px 96px; }
+      .eyebrow { font: 400 11px/1 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--blue); }
+      h1 { font: 300 clamp(40px, 7vw, 64px)/1.05 var(--serif); margin: 18px 0 8px; }
+      h2 { font: 400 26px/1.25 var(--serif); margin: 48px 0 8px; }
+      .updated { color: var(--soft); font-size: 14px; }
+      p, li { color: rgba(236,235,229,.86); }
+      ul { padding-left: 20px; }
+      a { color: var(--blue); }
+      strong { font-weight: 600; color: var(--paper); }
+      footer { border-top: 1px solid var(--line); padding: 28px 16px; text-align: center; color: var(--soft); font: 400 11px/1.6 var(--mono); letter-spacing: .08em; }
+    </style>
+  </head>
+  <body>
+    <header><a href="/">One More Photon</a></header>
+    <main>
+      <div class="eyebrow">Privacy</div>
+      <h1>Privacy policy</h1>
+      <p class="updated">Last updated 30 November 2026</p>
+
+      <p>One More Photon is a personal astrophotography project by Aous Abdo. This page covers two things: this website,
+      and a small tool, the <strong>One More Photon Google Drive uploader</strong> (shown on Google's sign-in screen as
+      <em>rclone-astro</em>), which I use to share image files.</p>
+
+      <h2>This website</h2>
+      <ul>
+        <li>The site has no accounts, no sign-up and no comments, and it doesn't collect personal information.</li>
+        <li>The dedication-card maker runs entirely in your browser. The names and message you type are kept only in the
+        link it makes (after the <code>#</code>), which browsers don't send to the server. Anyone you share that link
+        with can read them.</li>
+        <li>It sets no cookies and runs no analytics, advertising or tracking scripts.</li>
+        <li>It is hosted on GitHub Pages, and its typefaces load from Google Fonts. As with any website, those services
+        receive your IP address and browser details when your browser requests a page or a font. Their own privacy
+        policies cover that: <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a>,
+        <a href="https://policies.google.com/privacy">Google</a>.</li>
+      </ul>
+
+      <h2>The Google Drive uploader</h2>
+      <p>The uploader is a private, single-user setup of the open-source program
+      <a href="https://rclone.org">rclone</a>. I use it on my own computer to upload astrophotography files (images and
+      FITS data) to my own Google Drive, including folders I share with people who send me their data. It is not offered
+      to the public, and no one else signs in to it.</p>
+      <ul>
+        <li><strong>What it accesses:</strong> files and folders in my own Google Drive, through Google's Drive API, so it
+        can upload files, list folders and check that uploads arrived intact.</li>
+        <li><strong>Where data goes:</strong> only between my computer and my Google Drive. The sign-in token stays in a
+        configuration file on my computer. Nothing is sent to any other server or third party.</li>
+        <li><strong>What it never does:</strong> it doesn't sell or share Google user data, use it for advertising, or
+        use it to train AI or machine-learning models.</li>
+        <li><strong>Retention and deletion:</strong> the uploader keeps no copy of Drive data beyond the files I chose to
+        upload. Access can be revoked at any time at
+        <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>, which makes the stored
+        token useless.</li>
+      </ul>
+      <p>The uploader's use and transfer of information received from Google APIs adheres to the
+      <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+      including the Limited Use requirements.</p>
+
+      <h2>Changes and contact</h2>
+      <p>If this policy changes, this page will show the new date at the top. For questions, use the support address
+      shown on the uploader's Google sign-in screen.</p>
+    </main>
+    <footer>One More Photon · <a href="/">onemorephoton.com</a></footer>
+  </body>
+</html>
