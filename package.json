@@ -5,8 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && rm -rf dist && vite build --base=/ --outDir dist/client && node scripts/generate-static-routes.mjs && mkdir -p dist/server && cp worker/index.js dist/server/index.js",
-    "build:pages": "tsc -b && rm -rf dist && vite build --outDir dist/client && node scripts/generate-static-routes.mjs",
+    "build": "tsc -b && rm -rf dist && vite build --base=/ --outDir dist/client && node scripts/generate-static-routes.mjs && node scripts/generate-sitemap.mjs && mkdir -p dist/server && cp worker/index.js dist/server/index.js",
+    "build:pages": "tsc -b && rm -rf dist && vite build --outDir dist/client && node scripts/generate-static-routes.mjs && node scripts/generate-sitemap.mjs",
     "store:check": "node --check store-worker/src/index.js && node --test store-worker/test/*.test.js && wrangler deploy --dry-run --config store-worker/wrangler.jsonc",
     "store:dev": "wrangler dev --config store-worker/wrangler.jsonc",
     "store:deploy": "wrangler deploy --config store-worker/wrangler.jsonc",
