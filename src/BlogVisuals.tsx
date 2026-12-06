@@ -1,4 +1,3 @@
-import lagoonFieldNote from './lagoon-field-note.json'
 import './blog.css'
 
 export const DARK_SKY_ARTWORK = '/stories/dark-skies/dark-skies-photoreal-v3'
@@ -10,14 +9,14 @@ export function DarkSkyArtwork({ compact = false }: { compact?: boolean }) {
 export function BlogSpotlight() {
   return (
     <section className="blog-spotlight" aria-labelledby="blog-spotlight-title">
-      <a className="blog-spotlight-art" href={lagoonFieldNote.path} tabIndex={-1} aria-hidden="true">
-        <img className="ifn-spotlight-image" src="/stories/lagoon-trifid/field-1000.webp" width="1000" height="652" loading="lazy" alt="" />
+      <a className="blog-spotlight-art" href="/blog/greedy-for-photons/" tabIndex={-1} aria-hidden="true">
+        <img className="ifn-spotlight-image" src="/stories/psrb1259/03_me_at_the_vertex-1000.jpg" width="1000" height="750" loading="lazy" alt="" />
       </a>
       <div>
-        <p className="blog-eyebrow">New from the blog / Sagittarius</p>
-        <h2 id="blog-spotlight-title">Four telescopes,<br /><em>one field.</em></h2>
-        <p>See where each telescope contributed to 116 hours of the Lagoon and Trifid.</p>
-        <a className="blog-text-link" href={lagoonFieldNote.path}>Read the field note</a>
+        <p className="blog-eyebrow">New from the blog / From the archive</p>
+        <h2 id="blog-spotlight-title">Greedy<br /><em>for photons.</em></h2>
+        <p>Before the cameras, I was a gamma-ray astrophysicist. A pulsar that dives through a star every 3.4 years, the inside of the Parkes dish, and a gamma-ray flare nobody predicted.</p>
+        <a className="blog-text-link" href="/blog/greedy-for-photons/">Read the story</a>
         <a className="blog-small-link" href="/blog/">All field notes</a>
       </div>
     </section>
