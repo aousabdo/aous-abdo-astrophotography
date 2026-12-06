@@ -13,7 +13,9 @@ const refs=[
   ['atel3085','Abdo et al. · ATel #3085, Fermi LAT detection of GeV gamma-ray emission from PSR B1259−63','https://www.astronomerstelegram.org/?read=3085','22 December 2010. The first LAT detection, from the 32 days up to periastron.'],
   ['atel3111','Kong et al. · ATel #3111','https://www.astronomerstelegram.org/?read=3111','The first report of the rising gamma-ray activity in January 2011.'],
   ['atel3115','Abdo et al. · ATel #3115, continued increasing gamma-ray flux from PSR B1259−63','https://www.astronomerstelegram.org/?read=3115','19 January 2011. The flux still climbing during the second disk crossing.'],
-  ['nasa11','NASA Goddard (2011) · “Odd Couple” Binary Makes Dual Gamma-Ray Flares','https://www.nasa.gov/universe/odd-couple-binary-makes-dual-gamma-ray-flares','29 June 2011. NASA’s story on the campaign and the flare.'],
+  ['nasa11','NASA Goddard (2011) · “Odd Couple” Binary Makes Dual Gamma-Ray Flares','https://www.nasa.gov/universe/odd-couple-binary-makes-dual-gamma-ray-flares','29 June 2011. NASA’s press release on the campaign and the flare, with interview quotes.'],
+  ['svs11','NASA Scientific Visualization Studio (2011) · Stellar Odd Couple Makes Striking Flares','https://svs.gsfc.nasa.gov/10798/','ID 10798, 29 June 2011. The film, its transcript and full credits, and the orbit diagram.'],
+  ['video','NASA Goddard on YouTube · NASA | Stellar Odd Couple Makes Striking Flares','https://www.youtube.com/watch?v=W4Bx4s45Xeo','The short narrated film about the system.'],
   ['johnston92','Johnston et al. (1992) · PSR 1259−63: a binary radio pulsar with a Be star companion','https://ui.adsabs.harvard.edu/abs/1992ApJ...387L..37J/abstract','ApJ 387, L37. The discovery of the pulsar at Parkes.'],
   ['later','Later passages · arXiv:1504.06343 (2014 and 2010) and arXiv:1805.03537 (2017)','https://arxiv.org/abs/1805.03537','The flare after the 2017 periastron, bright and changing from day to day.'],
   ['atca','CSIRO · Australia Telescope Compact Array','https://www.csiro.au/en/about/facilities-collections/atnf/australia-telescope-compact-array','Six 22-metre antennas; five on a 3 km rail track, the sixth fixed 3 km farther west.'],
@@ -22,6 +24,15 @@ const refs=[
 function Cite({id}:{id:string}) {return <a className="ifn-cite" href={`#psr-ref-${id}`} aria-label={`Reference: ${refs.find(r=>r[0]===id)?.[1]}`}>[source]</a>}
 function Photo({file,alt,w,h,children}:{file:string;alt:string;w:number;h:number;children:ReactNode}) {
   return <figure className={'psr-photo'+(h>w?' psr-tall':'')}><a href={media+file} target="_blank" rel="noreferrer" aria-label={`Open full-size photo: ${alt}`}><img src={media+file} alt={alt} width={w} height={h} loading="lazy" decoding="async"/></a><figcaption>{children}</figcaption></figure>
+}
+function NasaVideo() {
+  const [play,setPlay]=useState(false)
+  const title='NASA | Stellar Odd Couple Makes Striking Flares'
+  return <figure className="psr-photo psr-video">{play
+    ?<div className="psr-video-frame"><iframe src="https://www.youtube-nocookie.com/embed/W4Bx4s45Xeo?autoplay=1&rel=0" title={title} allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowFullScreen referrerPolicy="strict-origin-when-cross-origin"/></div>
+    :<button type="button" className="psr-video-frame psr-video-poster" onClick={()=>setPlay(true)} aria-label={`Play the NASA video: ${title}`}><img src={media+'nasa_video_still.jpg'} alt="NASA animation of the pulsar crossing the glowing gas disk around its star" width={1280} height={720} loading="lazy" decoding="async"/><span className="psr-play" aria-hidden="true"/><span className="psr-video-label">Play NASA’s film</span></button>}
+    <figcaption><em>{title}</em>. NASA Goddard released the film on 29 June 2011, and its credits list me as the scientist. Video: NASA’s Goddard Space Flight Center. Playing it loads YouTube. <a href="https://www.youtube.com/watch?v=W4Bx4s45Xeo" target="_blank" rel="noreferrer">Watch on YouTube</a> · <a href="https://svs.gsfc.nasa.gov/10798/" target="_blank" rel="noreferrer">NASA’s page, with transcript and downloads</a></figcaption>
+  </figure>
 }
 function Pair({children}:{children:ReactNode}) {return <div className="psr-pair">{children}</div>}
 function Chapter({id,kicker,title,children}:{id:string;kicker:string;title:ReactNode;children:ReactNode}) {return <section id={id} className="ifn-chapter"><header className="ifn-prose"><p className="blog-eyebrow">{kicker}</p><h2>{title}</h2></header>{children}</section>}
@@ -40,6 +51,9 @@ export function PsrPost() {
     <Chapter id="psr-couple" kicker="THE SYSTEM" title={<>A very<br/><em>strange couple.</em></>}><div className="ifn-prose">
       <p>The dead star is <strong>PSR B1259−63</strong>, a pulsar: the collapsed core of an exploded star, a ball of neutrons spinning once every 47.76 milliseconds. On every turn it sweeps a beam of radio waves across the Earth, like a lighthouse. The Parkes telescope discovered it in 1989.<Cite id="johnston92"/></p>
       <p>Its partner is <strong>LS 2883</strong>, a hot, blue Be star more than twenty times the mass of the Sun. Be stars spin so fast that they shed a flattened disk of gas around their equators. The pulsar’s orbit is extremely stretched, with an eccentricity of about 0.87. For most of the orbit the two are far apart. Then for a few weeks the pulsar dives in to within about 100 million kilometres of the star, closer than Venus is to the Sun. Its orbit is tilted against the star’s disk, so it crosses that disk twice, once on the way in and once on the way out.<Cite id="abdo11"/></p>
+    </div>
+      <Photo file="nasa_b1259_diagram.jpg" w={1800} h={1079} alt="NASA diagram of the pulsar's orbit around LS 2883 and its gas disk, marking the November–December 2010 disk passage, closest approach on 15 December 2010, and the January–February 2011 passage">The system as seen from Earth, with the events of the 2010–2011 passage: faint gamma rays on the way in, closest approach on 15 December, and the intense flare on the way out. Diagram: NASA/Goddard Space Flight Center/Francis Reddy.<Cite id="svs11"/></Photo>
+    <div className="ifn-prose">
       <p>The pulsar is not a passive passenger. It blows a wind of particles moving at nearly the speed of light. Near the star that wind crashes into the star’s own wind and into the disk. The collision lights up across the whole spectrum, from radio waves to gamma rays hundreds of billions of times more energetic than visible light.</p>
       <blockquote>Once every 3.4 years. A few months long. Miss it, and you wait until 2014.</blockquote>
       <p>In 2010 the closest approach, called <em>periastron</em>, fell on <strong>15 December</strong>.</p>
@@ -89,8 +103,11 @@ export function PsrPost() {
       <p>At its brightest the system was putting out about 8 × 10³⁵ erg per second in gamma rays, assuming the emission goes out equally in all directions. That is almost exactly the pulsar’s <em>entire</em> spin-down power, all the energy it loses as it slows down. Taken at face value, nearly everything the pulsar had was coming out as gamma rays.<Cite id="abdo11"/></p>
       <blockquote>In radio and X-rays, nothing unusual happened.</blockquote>
       <p>The radio and X-ray light curves, including all the Compact Array data, looked like earlier passages while the gamma-ray sky lit up. A gamma-ray-only flare was not on anyone’s list of predictions.</p>
-      <p>The paper appeared in <em>The Astrophysical Journal Letters</em> in July 2011, from the Fermi LAT Collaboration together with our radio, X-ray and TeV partners.<Cite id="abdo11"/> Tam and collaborators reported the GeV detection independently in the same issue.<Cite id="tam11"/> NASA ran the story on 29 June 2011.<Cite id="nasa11"/> What I told them then is still true: even though we were waiting for this event, it surprised us.</p>
+      <p>The paper appeared in <em>The Astrophysical Journal Letters</em> in July 2011, from the Fermi LAT Collaboration together with our radio, X-ray and TeV partners.<Cite id="abdo11"/> Tam and collaborators reported the GeV detection independently in the same issue.<Cite id="tam11"/> </p>
+      <p>On 29 June 2011 NASA told the story in a press release and a short film. They interviewed me for it, and the release names me as the principal investigator of the NASA-funded international campaign.<Cite id="nasa11"/> What I told them then is still true:</p>
+      <blockquote>“Even though we were waiting for this event, it still surprised us.”</blockquote>
     </div>
+      <NasaVideo/>
       <Pair><Photo file="16_nrl_portrait_fermi_sky.jpg" w={1800} h={1198} alt="The author smiling in front of a large screen showing the Fermi gamma-ray sky map">At the Naval Research Laboratory, July 2011, with Fermi’s map of the gamma-ray sky behind me. Photo: U.S. Naval Research Laboratory / NASA.</Photo><Photo file="17_nrl_two_at_screens.jpg" w={1800} h={1198} alt="The author and Dr. Paul Ray seated in front of screens showing the Fermi sky">With Dr. Paul Ray, my friend and mentor, in front of the Fermi sky. Photo: U.S. Naval Research Laboratory / NASA.</Photo></Pair>
     </Chapter>
 
@@ -105,6 +122,6 @@ export function PsrPost() {
       <blockquote>The telescopes are smaller now. The greed is the same.</blockquote>
     </div></Chapter>
 
-    <section id="psr-sources" className="ifn-prose ifn-sources"><p className="blog-eyebrow">SOURCES & ACKNOWLEDGEMENTS</p><h2>Follow the evidence.</h2><ol>{refs.map(([id,title,url,note])=><li id={`psr-ref-${id}`} key={id}><a href={url} target="_blank" rel="noreferrer">{title}</a><p>{note}</p></li>)}</ol><p>Photographs at Parkes and Narrabri: {AUTHOR}, December 2010. Photographs at the Naval Research Laboratory, July 2011: U.S. Naval Research Laboratory / NASA. Thanks to the staff of CSIRO’s Australia Telescope National Facility at Parkes and Narrabri, and to every team in the 2010 campaign.</p></section>
+    <section id="psr-sources" className="ifn-prose ifn-sources"><p className="blog-eyebrow">SOURCES & ACKNOWLEDGEMENTS</p><h2>Follow the evidence.</h2><ol>{refs.map(([id,title,url,note])=><li id={`psr-ref-${id}`} key={id}><a href={url} target="_blank" rel="noreferrer">{title}</a><p>{note}</p></li>)}</ol><p>Photographs at Parkes and Narrabri: {AUTHOR}, December 2010. Photographs at the Naval Research Laboratory, July 2011: U.S. Naval Research Laboratory / NASA. Orbit diagram and film: NASA’s Goddard Space Flight Center. Thanks to the staff of CSIRO’s Australia Telescope National Facility at Parkes and Narrabri, and to every team in the 2010 campaign.</p></section>
   </main><BlogFooter author={AUTHOR}/></div>
 }
