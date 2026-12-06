@@ -21,16 +21,22 @@ function Ref({ id }: { id: string }) { return <a className="blog-ref" href={`#re
 
 export function BlogIndex() {
   useEffect(()=>{document.title='Blog — One More Photon'},[])
-  return <div className="blog-root"><a className="skip-link" href="#blog-main">Skip to articles</a><BlogHeader/><main id="blog-main"><header className="blog-index-heading"><p className="blog-eyebrow">THE BLOG / ONE MORE PHOTON</p><h1>Notes from<br/><em>under the sky.</em></h1><p>The science behind the light, the choices behind a photograph, and the places where a night of observing begins.</p></header><a className="blog-feature" href={lagoonFieldNote.path}>
-      <img src="/stories/lagoon-trifid/field-2200.webp" width="2200" height="1434" alt={lagoonFieldNote.imageAlt} />
+  return <div className="blog-root"><a className="skip-link" href="#blog-main">Skip to articles</a><BlogHeader/><main id="blog-main"><header className="blog-index-heading"><p className="blog-eyebrow">THE BLOG / ONE MORE PHOTON</p><h1>Notes from<br/><em>under the sky.</em></h1><p>The science behind the light, the choices behind a photograph, and the places where a night of observing begins.</p></header><a className="blog-feature" href="/blog/greedy-for-photons/">
+      <img className="ifn-feature-image" src="/stories/psrb1259/03_me_at_the_vertex.jpg" width="1800" height="1350" alt="The author in a hard hat standing at the centre of the Parkes radio telescope dish" />
       <div>
-        <span className="blog-eyebrow">New field note / Sagittarius</span>
-        <h2>Four telescopes,<br />one field.</h2>
-        <p>Follow 116 hours of exposure across the Lagoon and Trifid, then see where each telescope contributed.</p>
-        <span className="blog-byline">{lagoonFieldNote.author} · November 26, 2026</span>
-        <b>Read the field note</b>
+        <span className="blog-eyebrow">New / From the archive</span>
+        <h2>Greedy<br />for photons.</h2>
+        <p>Before the cameras, I was a gamma-ray astrophysicist. A pulsar that dives through a star every 3.4 years, the inside of the Parkes dish, and a gamma-ray flare nobody predicted.</p>
+        <span className="blog-byline">Dr. Aous Abdo · December 6, 2026</span>
+        <b>Read the story</b>
       </div>
-    </a><section className="blog-archive" aria-labelledby="blog-archive-title"><header><p className="blog-eyebrow">KEEP EXPLORING</p><h2 id="blog-archive-title">The light.<br/><em>The night behind it.</em></h2><p>Earlier essays and observing stories from under the sky.</p></header><div className="blog-card-grid"><a className="blog-story-card" href="/blog/the-dust-between-us-and-m81/">
+    </a><section className="blog-archive" aria-labelledby="blog-archive-title"><header><p className="blog-eyebrow">KEEP EXPLORING</p><h2 id="blog-archive-title">The light.<br/><em>The night behind it.</em></h2><p>Earlier essays and observing stories from under the sky.</p></header><div className="blog-card-grid"><a className="blog-story-card" href={lagoonFieldNote.path}>
+      <img src="/stories/lagoon-trifid/field-1000.webp" width="1000" height="652" alt={lagoonFieldNote.imageAlt} loading="lazy" />
+      <span className="blog-eyebrow">Field note / Sagittarius</span>
+      <h3>Four telescopes, one field.</h3>
+      <p>Follow 116 hours of exposure across the Lagoon and Trifid, then see where each telescope contributed.</p>
+      <span className="blog-text-link">Read the field note</span>
+    </a><a className="blog-story-card" href="/blog/the-dust-between-us-and-m81/">
       <img src="/stories/m81-ifn/blog_07_full_frame.jpg" width="2400" height="1570" alt="M81, M82 and faint cirrus across the surrounding star field" loading="lazy" />
       <span className="blog-eyebrow">Deep sky / Galactic cirrus</span>
       <h3>The dust between us and M81.</h3>

@@ -1,0 +1,11 @@
+/* PSR B1259-63 field note: photo layout on top of the shared field-note styles (m81-post.css). */
+.psr-photo{max-width:var(--ifn-width);margin:40px auto 45px;padding:0 28px}
+.psr-photo>a{display:block;cursor:zoom-in}
+.psr-photo img{display:block;width:100%;height:auto;background:#0b1117}
+.psr-photo figcaption{font-size:14px;line-height:1.9;color:#a1b9bf;padding:17px 0 0;max-width:910px}
+.psr-photo.psr-tall{max-width:640px}
+.psr-pair{max-width:var(--ifn-width);margin:40px auto 45px;padding:0 28px;display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+.psr-pair .psr-photo{margin:0;padding:0;max-width:none}
+.psr-pair .psr-photo img{aspect-ratio:4/3;object-fit:cover}
+@media(max-width:760px){.psr-pair{grid-template-columns:1fr;padding:0 22px;gap:30px}.psr-photo{padding:0 22px}.psr-pair .psr-photo img{aspect-ratio:auto}}
+@media print{.psr-photo,.psr-pair{break-inside:avoid;padding:0}.psr-pair{grid-template-columns:1fr 1fr}}
