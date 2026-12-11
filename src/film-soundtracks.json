@@ -202,6 +202,45 @@
       "fadeIn": 1.7999999999999998,
       "fadeOut": 3.0,
       "gainDb": -7.539999999999999
+    },
+    {
+      "film": "sun-halpha",
+      "score": "one",
+      "track": "Cylinder One",
+      "artist": "Chris Zabriskie",
+      "source": "https://chriszabriskie.com/cylinders/",
+      "file": "sun-halpha-film-cylinder-one.mp4",
+      "url": "/stories/sun-halpha/sun-halpha-film-cylinder-one.mp4",
+      "bytes": 18441870,
+      "sha256": "868b523fa9ab08922998b012fb64cf509a6046993c76c45ada0d061643610d48",
+      "duration": 83.6,
+      "videoStreamUnchanged": true
+    },
+    {
+      "film": "sun-halpha",
+      "score": "five",
+      "track": "Cylinder Five",
+      "artist": "Chris Zabriskie",
+      "source": "https://chriszabriskie.com/cylinders/",
+      "file": "sun-halpha-film-cylinder-five.mp4",
+      "url": "/stories/sun-halpha/sun-halpha-film-cylinder-five.mp4",
+      "bytes": 18443310,
+      "sha256": "c721f16738735a1b3713277ffc0ec4e1ebe13675d43a769b95955e1d3bf85a82",
+      "duration": 83.6,
+      "videoStreamUnchanged": true
+    },
+    {
+      "film": "sun-halpha",
+      "score": "celestial",
+      "track": "Celestial",
+      "artist": "Scott Buckley",
+      "source": "https://www.scottbuckley.com.au/library/celestial/",
+      "file": "sun-halpha-film-celestial.mp4",
+      "url": "/stories/sun-halpha/sun-halpha-film-celestial.mp4",
+      "bytes": 18446001,
+      "sha256": "a3627db5a6538e6c49a4545400fa2a82c8954d3f369a2d6696d08fa99bc86e18",
+      "duration": 83.6,
+      "videoStreamUnchanged": true
     }
   ],
   "tracks": [

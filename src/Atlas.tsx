@@ -139,7 +139,7 @@ function Atlas() {
         <div className="hero-edition"><span>Field notes / 2026</span><a href="#collection" onClick={() => { setFilter('november'); setQuery('') }}>The November collection <span>↘</span></a></div>
         <div className="hero-copy"><p className="kicker"><span/> Deep sky, from Earth</p><h1>Light that traveled<br/><em>all this way.</em></h1><p className="intro">Dust that hides the stars. Clouds that make them.<br/>A personal atlas of the sky, one long exposure at a time.</p><div className="hero-actions"><a className="hero-watch" href="#films"><span aria-hidden="true">▶</span> Watch Sun & Moon videos</a><a className="hero-photos" href="#collections">Explore photographs <b>↓</b></a><a className="hero-wallpapers" href="/wallpapers/">Get wallpapers <b>↗</b></a></div></div>
         <button className="hero-caption" onClick={() => openPhoto(hero)}><span>November / new finish</span><strong>The Iris Nebula</strong><small>NGC 7023 · {hoursLabel(heroView.hours) || 'Cepheus'} <b>↗</b></small></button>
-        <div className="hero-bottom"><span>Photographs by Dr. Aous Abdo</span><span>{photographs.length} subjects · {viewCount} views · 4 films · Six collections</span></div>
+        <div className="hero-bottom"><span>Photographs by Dr. Aous Abdo</span><span>{photographs.length} subjects · {viewCount} views · 5 films · Six collections</span></div>
       </section>
       <ChristmasSpotlight/>
       <Films/>
