@@ -513,6 +513,7 @@ function App() {
   if (path === '/gallery') return <Atlas />
   if (path === '/blog') return <BlogRoute />
   if (path === lagoonFieldNote.path.slice(0, -1)) return <BlogRoute lagoon />
+  if (path === '/blog/the-sun-in-a-single-line') return <BlogRoute sun />
   if (path === '/blog/greedy-for-photons') return <BlogRoute psr />
   if (path === '/blog/the-dust-between-us-and-m81') return <BlogRoute m81 />
   if (path === '/blog/how-far-for-dark-skies') return <BlogRoute article />

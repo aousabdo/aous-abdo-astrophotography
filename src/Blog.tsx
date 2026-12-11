@@ -30,7 +30,13 @@ export function BlogIndex() {
         <span className="blog-byline">Dr. Aous Abdo · December 6, 2026</span>
         <b>Read the story</b>
       </div>
-    </a><section className="blog-archive" aria-labelledby="blog-archive-title"><header><p className="blog-eyebrow">KEEP EXPLORING</p><h2 id="blog-archive-title">The light.<br/><em>The night behind it.</em></h2><p>Earlier essays and observing stories from under the sky.</p></header><div className="blog-card-grid"><a className="blog-story-card" href={lagoonFieldNote.path}>
+    </a><section className="blog-archive" aria-labelledby="blog-archive-title"><header><p className="blog-eyebrow">KEEP EXPLORING</p><h2 id="blog-archive-title">The light.<br/><em>The night behind it.</em></h2><p>Earlier essays and observing stories from under the sky.</p></header><div className="blog-card-grid"><a className="blog-story-card" href="/blog/the-sun-in-a-single-line/">
+      <img src="/stories/sun-halpha/film-poster.jpg" width="1920" height="1080" alt="The Sun in gold hydrogen-alpha light, with sunspots, filaments and prominences" loading="lazy" />
+      <span className="blog-eyebrow">New / The Sun in hydrogen-alpha</span>
+      <h3>The Sun in a single line.</h3>
+      <p>A film of sunspots, a filament seven Earths long and live prominences, and the physics and processing behind it.</p>
+      <span className="blog-text-link">Watch and read</span>
+    </a><a className="blog-story-card" href={lagoonFieldNote.path}>
       <img src="/stories/lagoon-trifid/field-1000.webp" width="1000" height="652" alt={lagoonFieldNote.imageAlt} loading="lazy" />
       <span className="blog-eyebrow">Field note / Sagittarius</span>
       <h3>Four telescopes, one field.</h3>
