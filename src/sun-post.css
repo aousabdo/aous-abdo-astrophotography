@@ -1,0 +1,13 @@
+/* The Sun in a single line (Dec 2026): figures and film on top of the field-note styles (m81-post.css, psr-post.css). */
+.sun-post .sun-wide{max-width:1240px}
+.sun-post .sun-figure img{border-radius:2px}
+.sun-panel-labels{display:grid;gap:10px;margin:0 0 10px;font:12px/1.5 var(--mono,monospace);letter-spacing:.06em;text-transform:uppercase;color:#e5be88}
+.sun-panel-labels span{text-align:center}
+.sun-post .sun-figure figcaption .sun-panel-labels{margin:-4px 0 12px}
+.sun-film{max-width:1240px}
+.sun-film video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#05080b;border:1px solid #27343b}
+.sun-film figcaption a{color:#e3c49b;text-decoration:underline;text-underline-offset:4px}
+.sun-post .ifn-sources p a{color:#e3c49b}
+.sun-post .blog-equation{overflow-x:auto;overflow-y:hidden;padding:6px 0}
+@media(max-width:760px){.sun-panel-labels{font-size:10px;letter-spacing:.02em}}
+@media print{.sun-film{display:none}}
