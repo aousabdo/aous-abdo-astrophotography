@@ -211,8 +211,8 @@
       "source": "https://chriszabriskie.com/cylinders/",
       "file": "sun-halpha-film-cylinder-one.mp4",
       "url": "/stories/sun-halpha/sun-halpha-film-cylinder-one.mp4",
-      "bytes": 18441870,
-      "sha256": "868b523fa9ab08922998b012fb64cf509a6046993c76c45ada0d061643610d48",
+      "bytes": 18452089,
+      "sha256": "72ff61d34d2c21c0006b836a3428804debda1e28e6b50a492f5bf7e2a015204c",
       "duration": 83.6,
       "videoStreamUnchanged": true
     },
@@ -224,8 +224,8 @@
       "source": "https://chriszabriskie.com/cylinders/",
       "file": "sun-halpha-film-cylinder-five.mp4",
       "url": "/stories/sun-halpha/sun-halpha-film-cylinder-five.mp4",
-      "bytes": 18443310,
-      "sha256": "c721f16738735a1b3713277ffc0ec4e1ebe13675d43a769b95955e1d3bf85a82",
+      "bytes": 18453529,
+      "sha256": "665ee2944787fc578e0ac15ae358547761cf54ca89d47e45b71a2533e99de955",
       "duration": 83.6,
       "videoStreamUnchanged": true
     },
@@ -237,8 +237,8 @@
       "source": "https://www.scottbuckley.com.au/library/celestial/",
       "file": "sun-halpha-film-celestial.mp4",
       "url": "/stories/sun-halpha/sun-halpha-film-celestial.mp4",
-      "bytes": 18446001,
-      "sha256": "a3627db5a6538e6c49a4545400fa2a82c8954d3f369a2d6696d08fa99bc86e18",
+      "bytes": 18456220,
+      "sha256": "ad22d7bf472c6fba04fee522d337058b627ed68257b3a5f71d522d861fc5487b",
       "duration": 83.6,
       "videoStreamUnchanged": true
     }
