@@ -34,8 +34,8 @@ export function BlogIndex() {
       <img src="/stories/homeport-inn/02_house_and_gazebo.jpg" width="1800" height="832" alt="The white farmhouse and gazebo at Homeport Inn under a blue sky" loading="lazy" />
       <span className="blog-eyebrow">New / Observing trip</span>
       <h3>Two nights at Homeport Inn.</h3>
-      <p>Five telescopes in a field in the Missouri Ozarks, a campfire, a Bortle 2 sky, and the cows at breakfast.</p>
-      <span className="blog-text-link">Read the story</span>
+      <p>Five telescopes in a field in the Missouri Ozarks, a campfire, a Bortle 2 sky, and the cows at breakfast. With a two-minute film of the trip.</p>
+      <span className="blog-text-link">Watch and read</span>
     </a><a className="blog-story-card" href="/blog/the-sun-in-a-single-line/">
       <img src="/stories/sun-halpha/film-poster.jpg" width="1920" height="1080" alt="The Sun in gold hydrogen-alpha light, with sunspots, filaments and prominences" loading="lazy" />
       <span className="blog-eyebrow">The Sun in hydrogen-alpha</span>
