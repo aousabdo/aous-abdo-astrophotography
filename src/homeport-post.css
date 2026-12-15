@@ -1,0 +1,4 @@
+/* Two nights at Homeport Inn (Dec 2026): phone photos are portrait as often as landscape, so pairs keep their own shape. */
+.hp-post .psr-pair .psr-photo img{aspect-ratio:auto}
+.hp-post .psr-photo.psr-tall{max-width:560px}
+.hp-post .psr-pair{max-width:960px}

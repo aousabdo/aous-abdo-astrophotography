@@ -30,9 +30,15 @@ export function BlogIndex() {
         <span className="blog-byline">Dr. Aous Abdo · December 6, 2026</span>
         <b>Read the story</b>
       </div>
-    </a><section className="blog-archive" aria-labelledby="blog-archive-title"><header><p className="blog-eyebrow">KEEP EXPLORING</p><h2 id="blog-archive-title">The light.<br/><em>The night behind it.</em></h2><p>Earlier essays and observing stories from under the sky.</p></header><div className="blog-card-grid"><a className="blog-story-card" href="/blog/the-sun-in-a-single-line/">
+    </a><section className="blog-archive" aria-labelledby="blog-archive-title"><header><p className="blog-eyebrow">KEEP EXPLORING</p><h2 id="blog-archive-title">The light.<br/><em>The night behind it.</em></h2><p>Earlier essays and observing stories from under the sky.</p></header><div className="blog-card-grid"><a className="blog-story-card" href="/blog/two-nights-at-homeport-inn/">
+      <img src="/stories/homeport-inn/02_house_and_gazebo.jpg" width="1800" height="832" alt="The white farmhouse and gazebo at Homeport Inn under a blue sky" loading="lazy" />
+      <span className="blog-eyebrow">New / Observing trip</span>
+      <h3>Two nights at Homeport Inn.</h3>
+      <p>Five telescopes in a field in the Missouri Ozarks, a campfire, a Bortle 2 sky, and the cows at breakfast.</p>
+      <span className="blog-text-link">Read the story</span>
+    </a><a className="blog-story-card" href="/blog/the-sun-in-a-single-line/">
       <img src="/stories/sun-halpha/film-poster.jpg" width="1920" height="1080" alt="The Sun in gold hydrogen-alpha light, with sunspots, filaments and prominences" loading="lazy" />
-      <span className="blog-eyebrow">New / The Sun in hydrogen-alpha</span>
+      <span className="blog-eyebrow">The Sun in hydrogen-alpha</span>
       <h3>The Sun in a single line.</h3>
       <p>A film of sunspots, a filament seven Earths long and live prominences, and the physics and processing behind it.</p>
       <span className="blog-text-link">Watch and read</span>

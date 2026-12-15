@@ -5,4 +5,5 @@ const Lagoon=lazy(()=>import('./LagoonFieldNote').then(m=>({default:m.LagoonFiel
 const M81=lazy(()=>import('./M81Post').then(m=>({default:m.M81Post})))
 const Psr=lazy(()=>import('./PsrPost').then(m=>({default:m.PsrPost})))
 const Sun=lazy(()=>import('./SunPost').then(m=>({default:m.SunPost})))
-export function BlogRoute({article=false,m81=false,lagoon=false,psr=false,sun=false}:{article?:boolean;m81?:boolean;lagoon?:boolean;psr?:boolean;sun?:boolean}) {return <Suspense fallback={<div role="status" style={{minHeight:'60vh',padding:'120px 6%',color:'#eee9dd',background:'#0c151b'}}>Loading field notes…</div>}>{sun?<Sun/>:psr?<Psr/>:lagoon?<Lagoon/>:m81?<M81/>:article?<Article/>:<Index/>}</Suspense>}
+const Homeport=lazy(()=>import('./HomeportPost').then(m=>({default:m.HomeportPost})))
+export function BlogRoute({article=false,m81=false,lagoon=false,psr=false,sun=false,homeport=false}:{article?:boolean;m81?:boolean;lagoon?:boolean;psr?:boolean;sun?:boolean;homeport?:boolean}) {return <Suspense fallback={<div role="status" style={{minHeight:'60vh',padding:'120px 6%',color:'#eee9dd',background:'#0c151b'}}>Loading field notes…</div>}>{homeport?<Homeport/>:sun?<Sun/>:psr?<Psr/>:lagoon?<Lagoon/>:m81?<M81/>:article?<Article/>:<Index/>}</Suspense>}
