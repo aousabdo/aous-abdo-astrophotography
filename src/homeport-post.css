@@ -6,3 +6,4 @@
 .hp-film video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#05080b;border:1px solid #27343b}
 .hp-film figcaption a{color:#e3c49b;text-decoration:underline;text-underline-offset:4px}
 @media print{.hp-film{display:none}}
+.hp-post .ifn-prose a:not(.ifn-cite):not(.ifn-back),.hp-post .psr-photo figcaption a{color:#e3c49b;text-decoration:underline;text-underline-offset:4px}

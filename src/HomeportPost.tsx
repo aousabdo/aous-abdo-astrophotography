@@ -8,6 +8,7 @@ import './homeport-post.css'
 const AUTHOR='Dr. Aous Abdo'
 export const HOMEPORT_PATH='/blog/two-nights-at-homeport-inn/'
 const media='/stories/homeport-inn/'
+const FB='https://www.facebook.com/p/Homeport-Inn-Current-River-61578905696357/'
 function Photo({file,alt,w,h,children}:{file:string;alt:string;w:number;h:number;children?:ReactNode}) {
   return <figure className={'psr-photo'+(h>w?' psr-tall':'')}><a href={media+file} target="_blank" rel="noreferrer" aria-label={`Open full-size photo: ${alt}`}><img src={media+file} alt={alt} width={w} height={h} loading="lazy" decoding="async"/></a>{children?<figcaption>{children}</figcaption>:null}</figure>
 }
@@ -92,11 +93,12 @@ export function HomeportPost() {
     <Chapter id="hp-go" kicker="ADVICE" title={<>If you are<br/><em>thinking of going.</em></>}><div className="ifn-prose">
       <p>If you photograph the night sky, or you just want to see it the way it should look, go. Bring warm clothes in winter, a red flashlight, and something to sit on by the fire. Check the moon before you book: the two nights I picked were just after new moon, and that made all the difference.</p>
       <p>If you are not into stars at all, go anyway. The house, the farm, the quiet and the hosts are worth the trip on their own.</p>
+      <p>You can find Homeport Inn on Facebook: <a href={FB} target="_blank" rel="noreferrer">Homeport Inn Current River</a>.</p>
       <p className="ifn-lead">Thank you, Holly, and thank you to your husband. I will be back.</p>
     </div>
-      <Photo file="18_house_morning.jpg" w={1800} h={832} alt="The farmhouse in the morning light">Homeport Inn, Current River, Missouri.</Photo>
+      <Photo file="18_house_morning.jpg" w={1800} h={832} alt="The farmhouse in the morning light">Homeport Inn, Current River, Missouri. <a href={FB} target="_blank" rel="noreferrer">Homeport Inn on Facebook</a>.</Photo>
     </Chapter>
 
-    <section id="hp-credits" className="ifn-prose ifn-sources"><p className="blog-eyebrow">CREDITS</p><p>Photographs and astrophotographs: {AUTHOR}, 10–12 December 2026, at Homeport Inn on the Current River, Missouri. The finished astrophotographs combine every usable exposure of each target; the captions give the total hours and how many of those nights were at the farm. Film music: “Celestial” by Scott Buckley, CC BY 4.0. Thanks to Holly and her husband for their hospitality.</p></section>
+    <section id="hp-credits" className="ifn-prose ifn-sources"><p className="blog-eyebrow">CREDITS</p><p>Photographs and astrophotographs: {AUTHOR}, 10–12 December 2026, at Homeport Inn on the Current River, Missouri. The finished astrophotographs combine every usable exposure of each target; the captions give the total hours and how many of those nights were at the farm. Film music: “Celestial” by Scott Buckley, CC BY 4.0. Thanks to Holly and her husband for their hospitality. <a href={FB} target="_blank" rel="noreferrer">Homeport Inn Current River on Facebook</a>.</p></section>
   </main><BlogFooter author={AUTHOR}/></div>
 }
