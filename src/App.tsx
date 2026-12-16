@@ -7,6 +7,7 @@ import { WallpapersPage, WallpaperLink } from './Wallpapers'
 import scienceInsights from './science-insights.json'
 import { scienceObjects } from './science'
 import Atlas from './Atlas'
+import { StarlessComparison, starlessComparisons } from './StarlessComparison'
 import { useEffect, useMemo, useState, type CSSProperties, type ReactNode } from 'react'
 import { homeProjects, photographs, projectFamilies, type Photograph, type Project } from './content'
 
@@ -445,6 +446,7 @@ function WorkPage() {
 const legacyScienceIds:Record<string,string> = {"m51-whirlpool-galaxy": "m51", "dark-shark-nebula-flt120": "shark", "andromeda-galaxy-flt120": "andromeda", "rho-ophiuchi-sqa55-2026": "rho-ophiuchi", "heart-nebula-flt120": "heart", "horsehead-nebula-flt120": "horsehead", "witch-head-nebula-sqa55": "witch-head", "cocoon-nebula-flt120": "cocoon", "elephant-trunk-nebula-sqa55": "elephant-trunk", "pillars-of-creation-flt120": "eagle", "lagoon-nebula-flt120-2026": "lagoon", "cave-nebula-flt120": "cave", "sh2-131-flt120": "elephant-trunk", "ny-cephei-sqa55": "cave", "dark-river": "elephant-trunk", "lagoon": "lagoon", "cyan-rift": "north-america", "spiral": "m81", "sombrero-galaxy-origin": "sombrero", "crescent": "crescent", "crescent-origin": "crescent", "stellar-dust": "rho-ophiuchi", "veil": "veil", "cosmic-garden": "crescent", "silver-island": "m82", "north-america": "north-america", "blue-hour": "iris", "red-emission": "lagoon", "starfield": "starfield", "loch-ness-nebula": "loch-ness", "ic-4756": "ic4756", "sagittarius-star-cloud-origin": "starfield", "lagoon-wide": "lagoon-trifid", "dark-dust": "elephant-trunk", "lagoon-origin": "lagoon", "trifid-nebula": "trifid", "pillars-of-creation": "eagle", "pillars-of-creation-askar-103apo": "eagle", "rosette-nebula": "rosette"}
 
 function PhotographPage({ photo }: { photo: Photograph }) {
+  const comparison = starlessComparisons.find(frame => frame.slug === photo.slug)
   const scienceId = legacyScienceIds[photo.slug]
   const science = scienceObjects[scienceId]
   const insight = scienceInsights[scienceId as keyof typeof scienceInsights]
@@ -471,10 +473,14 @@ function PhotographPage({ photo }: { photo: Photograph }) {
           <button onClick={() => void sharePage(`${photo.title} — One More Photon`, photo.note)}>Share this photograph ↗</button>
         </header>
 
-        <figure className="photo-stage">
-          <img src={asset(photo.src)} alt={photo.note} />
-          <figcaption>Ancient light · collected from Earth</figcaption>
-        </figure>
+        {comparison ? (
+          <div className="photo-stage"><StarlessComparison key={comparison.slug} frame={comparison} detail /></div>
+        ) : (
+          <figure className="photo-stage">
+            <img src={asset(photo.src)} alt={photo.note} />
+            <figcaption>Ancient light · collected from Earth</figcaption>
+          </figure>
+        )}
 
         <section className="photo-narrative">
           <div><p className="section-number">{photo.collection || 'THE PHOTOGRAPH'}</p><h1>{photo.title}</h1></div>
