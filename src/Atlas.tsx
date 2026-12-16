@@ -9,6 +9,7 @@ import { WallpaperSpotlight, WallpaperLink } from './Wallpapers'
 import { ChristmasSpotlight } from './ChristmasSpotlight'
 import { ScienceSummary, ScienceReader, ScienceStories } from './SciencePanel'
 import { archiveUrl, relatedProjects, widerProjects } from './atlas-projects'
+import { StarlessComparison, starlessComparisons } from './StarlessComparison'
 
 const imageSrcSet = (v: View) => [900, 2600].map(n => `${n === 900 ? v.thumb : v.src} ${Math.round(v.width * Math.min(1, n / Math.max(v.width, v.height)))}w`).join(', ')
 const dateLabel = (date: string) => new Date(date + 'T12:00:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })
@@ -140,6 +141,15 @@ function Atlas() {
         <div className="hero-copy"><p className="kicker"><span/> Deep sky, from Earth</p><h1>Light that traveled<br/><em>all this way.</em></h1><p className="intro">Dust that hides the stars. Clouds that make them.<br/>A personal atlas of the sky, one long exposure at a time.</p><div className="hero-actions"><a className="hero-watch" href="#films"><span aria-hidden="true">▶</span> Watch Sun & Moon videos</a><a className="hero-photos" href="#collections">Explore photographs <b>↓</b></a><a className="hero-wallpapers" href="/wallpapers/">Get wallpapers <b>↗</b></a></div></div>
         <button className="hero-caption" onClick={() => openPhoto(hero)}><span>November / new finish</span><strong>The Iris Nebula</strong><small>NGC 7023 · {hoursLabel(heroView.hours) || 'Cepheus'} <b>↗</b></small></button>
         <div className="hero-bottom"><span>Photographs by Dr. Aous Abdo</span><span>{photographs.length} subjects · {viewCount} views · 5 films · Six collections</span></div>
+      </section>
+      <section className="starless-section" id="starless" aria-labelledby="starless-heading">
+        <header className="starless-heading">
+          <h2 id="starless-heading">The sky without stars</h2>
+          <p><span className="starless-hover-hint">Hover over a frame or choose </span><span className="starless-touch-hint">Choose </span>Starless to see the dust and gas more clearly.</p>
+        </header>
+        <div className="starless-grid">
+          {starlessComparisons.map(frame => <StarlessComparison key={frame.slug} frame={frame} />)}
+        </div>
       </section>
       <ChristmasSpotlight/>
       <Films/>
