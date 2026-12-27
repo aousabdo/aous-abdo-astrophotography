@@ -30,7 +30,13 @@ export function BlogIndex() {
         <span className="blog-byline">Dr. Aous Abdo · December 6, 2026</span>
         <b>Read the story</b>
       </div>
-    </a><section className="blog-archive" aria-labelledby="blog-archive-title"><header><p className="blog-eyebrow">KEEP EXPLORING</p><h2 id="blog-archive-title">The light.<br/><em>The night behind it.</em></h2><p>Earlier essays and observing stories from under the sky.</p></header><div className="blog-card-grid"><a className="blog-story-card" href="/blog/two-nights-at-homeport-inn/">
+    </a><section className="blog-archive" aria-labelledby="blog-archive-title"><header><p className="blog-eyebrow">KEEP EXPLORING</p><h2 id="blog-archive-title">The light.<br/><em>The night behind it.</em></h2><p>Earlier essays and observing stories from under the sky.</p></header><div className="blog-card-grid"><a className="blog-story-card" href="/blog/i-came-for-the-stars-i-found-sunny/">
+      <img src="/stories/sunny/hero-wide.jpg" width="1920" height="1080" alt="Three telescopes behind a white fence at sunrise in Amargosa Valley, Nevada" loading="lazy" />
+      <span className="blog-eyebrow">New / A thank-you</span>
+      <h3>I came for the stars. I found Sunny.</h3>
+      <p>Three telescopes in a yard on the edge of Death Valley, a full Moon, and a host who cooked me dinner. With a one-minute film and the whole sky over her roof.</p>
+      <span className="blog-text-link">Watch and read</span>
+    </a><a className="blog-story-card" href="/blog/two-nights-at-homeport-inn/">
       <img src="/stories/homeport-inn/02_house_and_gazebo.jpg" width="1800" height="832" alt="The white farmhouse and gazebo at Homeport Inn under a blue sky" loading="lazy" />
       <span className="blog-eyebrow">New / Observing trip</span>
       <h3>Two nights at Homeport Inn.</h3>
