@@ -1,3 +1,4 @@
+import { Collection } from './measure/Collection'
 import { BlogHeader, BlogFooter } from './BlogChrome'
 import lagoonFieldNote from './lagoon-field-note.json'
 import { DarkSkyArtwork, DARK_SKY_ARTWORK } from './BlogVisuals'
@@ -21,7 +22,7 @@ function Ref({ id }: { id: string }) { return <a className="blog-ref" href={`#re
 
 export function BlogIndex() {
   useEffect(()=>{document.title='Blog — One More Photon'},[])
-  return <div className="blog-root"><a className="skip-link" href="#blog-main">Skip to articles</a><BlogHeader/><main id="blog-main"><header className="blog-index-heading"><p className="blog-eyebrow">THE BLOG / ONE MORE PHOTON</p><h1>Notes from<br/><em>under the sky.</em></h1><p>The science behind the light, the choices behind a photograph, and the places where a night of observing begins.</p></header><a className="blog-feature" href="/blog/greedy-for-photons/">
+  return <div className="blog-root"><a className="skip-link" href="#blog-main">Skip to articles</a><BlogHeader/><main id="blog-main"><header className="blog-index-heading"><p className="blog-eyebrow">THE BLOG / ONE MORE PHOTON</p><h1>Notes from<br/><em>under the sky.</em></h1><p>The science behind the light, the choices behind a photograph, and the places where a night of observing begins.<a className="mm-toplink" href="#measure-title">Try five experiments from my archive ↓</a></p></header><a className="blog-feature" href="/blog/greedy-for-photons/">
       <img className="ifn-feature-image" src="/stories/psrb1259/03_me_at_the_vertex.jpg" width="1800" height="1350" alt="The author in a hard hat standing at the centre of the Parkes radio telescope dish" />
       <div>
         <span className="blog-eyebrow">New / From the archive</span>
@@ -30,7 +31,7 @@ export function BlogIndex() {
         <span className="blog-byline">Dr. Aous Abdo · December 6, 2026</span>
         <b>Read the story</b>
       </div>
-    </a><section className="blog-archive" aria-labelledby="blog-archive-title"><header><p className="blog-eyebrow">KEEP EXPLORING</p><h2 id="blog-archive-title">The light.<br/><em>The night behind it.</em></h2><p>Earlier essays and observing stories from under the sky.</p></header><div className="blog-card-grid"><a className="blog-story-card" href="/blog/i-came-for-the-stars-i-found-sunny/">
+    </a><Collection/><section className="blog-archive" aria-labelledby="blog-archive-title"><header><p className="blog-eyebrow">KEEP EXPLORING</p><h2 id="blog-archive-title">The light.<br/><em>The night behind it.</em></h2><p>Earlier essays and observing stories from under the sky.</p></header><div className="blog-card-grid"><a className="blog-story-card" href="/blog/i-came-for-the-stars-i-found-sunny/">
       <img src="/stories/sunny/hero-wide.jpg" width="1920" height="1080" alt="Three telescopes behind a white fence at sunrise in Amargosa Valley, Nevada" loading="lazy" />
       <span className="blog-eyebrow">New / A thank-you</span>
       <h3>I came for the stars. I found Sunny.</h3>

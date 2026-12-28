@@ -5,7 +5,9 @@ const output=path.join(root,'dist/client'), site='https://onemorephoton.com'
 const template=await readFile(path.join(output,'index.html'),'utf8')
 const esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 const lagoonFieldNote=JSON.parse(await readFile(path.join(root,'src/lagoon-field-note.json'),'utf8'))
+const measures=JSON.parse(await readFile(path.join(root,'src/measure/collection.json'),'utf8'))
 const posts=[
+ ...measures,
  {path:'/blog/i-came-for-the-stars-i-found-sunny/',title:'I came for the stars. I found Sunny.',description:'A thank-you to Sunny, my Airbnb host in Amargosa Valley, Nevada, on the edge of Death Valley: three telescopes in her yard, a full Moon, a homemade dinner, and the pictures her sky gave me. With a one-minute film by Dr. Aous Abdo.',date:'2026-12-27',author:'Dr. Aous Abdo',image:'/stories/sunny/social.jpg',imageAlt:'Sunrise over the desert behind a telescope, with the words: I found Sunny.'},
  {path:'/blog/two-nights-at-homeport-inn/',title:'Two nights at Homeport Inn',description:'Five telescopes in a field on a cattle farm near the Current River in the Missouri Ozarks: a campfire, a Bortle 2 sky, thirteen finished astrophotographs, and the herd at breakfast. An observing trip by Dr. Aous Abdo.',date:'2026-12-14',author:'Dr. Aous Abdo',image:'/stories/homeport-inn/social.jpg',imageAlt:'The white farmhouse and gazebo at Homeport Inn under a blue sky'},
  {path:'/blog/the-sun-in-a-single-line/',title:'The Sun in a single line',description:'A film of the Sun in hydrogen-alpha light from a 40 mm telescope: sunspots, a filament seven Earths long and live prominences, with the physics, the lucky imaging and the double image found in the optics. A field note by Dr. Aous Abdo.',date:'2026-12-10',author:'Dr. Aous Abdo',image:'/stories/sun-halpha/social.jpg',imageAlt:'The Sun in gold hydrogen-alpha light on a black background'},
@@ -29,4 +31,5 @@ for(const page of [index,scope,...posts.filter(p=>p.path.startsWith('/blog/'))])
 }
 const feed=`<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>One More Photon — Notes from Under the Sky</title><link>${site}/blog/</link><description>Science, dark skies, and the work behind the photographs.</description><language>en</language><atom:link href="${site}/blog/feed.xml" rel="self" type="application/rss+xml"/>${posts.map(p=>`<item><title>${esc(p.title)}</title><link>${site+p.path}</link><guid isPermaLink="true">${site+p.path}</guid><description>${esc(p.description)} By ${esc(p.author)}.</description>${p.date?`<pubDate>${new Date(p.date+'T00:00:00-05:00').toUTCString()}</pubDate>`:''}</item>`).join('')}</channel></rss>`
 await writeFile(path.join(output,'blog/feed.xml'),feed)
+await import('./render-measures.mjs')
 console.log(`Generated blog index, ${posts.filter(p=>p.path.startsWith('/blog/')).length} articles, structured data and ${posts.length}-entry RSS feed.`)

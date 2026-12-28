@@ -1,3 +1,4 @@
+import measures from './measure/collection.json'
 import { BlogRoute } from './BlogRoute'
 import { ScopeAndSkyPage, ScopeAndSkySection } from './ScopeAndSky'
 import lagoonFieldNote from './lagoon-field-note.json'
@@ -518,6 +519,8 @@ function App() {
   if (path === '/') return <Atlas />
   if (path === '/gallery') return <Atlas />
   if (path === '/blog') return <BlogRoute />
+  const measure = measures.find(item => item.path.slice(0, -1) === path)
+  if (measure) return <BlogRoute measure={measure.id} />
   if (path === lagoonFieldNote.path.slice(0, -1)) return <BlogRoute lagoon />
   if (path === '/blog/i-came-for-the-stars-i-found-sunny') return <BlogRoute sunny />
   if (path === '/blog/two-nights-at-homeport-inn') return <BlogRoute homeport />
