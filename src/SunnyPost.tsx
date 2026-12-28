@@ -54,7 +54,7 @@ function Pic({file,alt,w,h,children,cls=''}:{file:string;alt:string;w:number;h:n
 }
 function Chapter({id,kicker,title,children}:{id:string;kicker:string;title:ReactNode;children:ReactNode}) {return <section id={id} className="ifn-chapter sn-chapter"><header className="ifn-prose"><p className="blog-eyebrow">{kicker}</p><h2>{title}</h2></header>{children}</section>}
 
-/** The film's opening shot as a slow, silent loop. It stays a still picture for anyone who asks for less motion. */
+/** The yard at sunrise as a slow, silent loop. It stays a still picture for anyone who asks for less motion. */
 function Hero({children}:{children:ReactNode}) {
   const [tall]=useState(()=>window.matchMedia('(max-aspect-ratio: 4/5)').matches), [still]=useState(()=>window.matchMedia('(prefers-reduced-motion: reduce)').matches), v=useRef<HTMLVideoElement>(null), kind=tall?'tall':'wide'
   useEffect(()=>{const el=v.current; if(!el)return; el.muted=true; void el.play().catch(()=>undefined)},[])
@@ -185,7 +185,7 @@ export function SunnyPost() {
 
     <section id="sn-credits" className="ifn-prose ifn-sources"><p className="blog-eyebrow">Notes and credits</p>
       <p>Photographs and astrophotographs: {AUTHOR}. The yard was photographed at sunrise on December 24, 2026, and the house on the afternoon of December 25. I took a few bits of litter out of the phone pictures, and covered my own reflection in one window with the same window from another of the pictures.</p>
-      <p>In the film, the sense of depth when the camera moves is added to still pictures, and the night view of the yard is recreated from the sunrise photograph, with the stars at their true places for 9:45 PM.</p>
+      <p>In the film, the sense of depth when the camera moves is added to still pictures, the stars that rush past are an effect, and the night view of the yard is recreated from the sunrise photograph, with the stars at their true places for 9:45 PM. The music was made for the film with an AI tool, sampled piano and sampled orchestra.</p>
       <p>The sky map is calculated for Amargosa Valley on the night of December 23 to 24, 2026, in Pacific time. Star positions come from the XHIP catalogue through <a href="https://github.com/ofrohn/d3-celestial" target="_blank" rel="noreferrer">d3-celestial</a> by Olaf Frohn.</p>
       <p>Sunny’s ratings, reviews and listings are as Airbnb showed them on December 26 and 27, 2026. Sunny fed me, and I promised her this post. Nobody paid me to write it.</p></section>
   </main><BlogFooter author={AUTHOR}/></div>
