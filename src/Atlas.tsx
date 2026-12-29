@@ -13,12 +13,18 @@ import { StarlessComparison, starlessComparisons } from './StarlessComparison'
 
 const imageSrcSet = (v: View) => [900, 2600].map(n => `${n === 900 ? v.thumb : v.src} ${Math.round(v.width * Math.min(1, n / Math.max(v.width, v.height)))}w`).join(', ')
 const dateLabel = (date: string) => new Date(date + 'T12:00:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })
-const hoursLabel = (hours?: number | null) => hours ? `${Number(hours.toFixed(2))} h integration` : null
-const updatedInNovember = (photo: Photograph) => photo.views.some(v => v.date.startsWith('2026-11'))
+const editions = [
+  { id: 'december', title: 'December', prefix: '2026-12' },
+  { id: 'november', title: 'November', prefix: '2026-11' },
+]
+const editionFromUrl = () => editions.find(e => e.id === new URLSearchParams(location.search).get('edition'))?.id ?? 'all'
+const highlights = ['heart-soul', 'thors-helmet', 'm51', 'witch-head', 'flaming-star'].map(id => photographs.find(p => p.id === id)!)
+const inEdition = (photo: Photograph, prefix: string) => photo.views.some(v => v.date.startsWith(prefix))
 const groupName = (id: string) => groups.find(g => g.id === id)?.title || id
 
 function Atlas() {
-  const [filter, setFilter] = useState('all')
+  const [filter, setFilter] = useState(editionFromUrl)
+  const [cover, setCover] = useState(0)
   const [query, setQuery] = useState(() => new URLSearchParams(window.location.search).get('q') ?? '')
   const [sort, setSort] = useState('curated')
   const [active, setActive] = useState<Photograph | null>(null)
@@ -33,21 +39,28 @@ function Atlas() {
   const [science, setScience] = useState(false)
   const dialog = useRef<HTMLDivElement>(null)
   const opener = useRef<HTMLElement | null>(null)
-  const latestCount = photographs.filter(updatedInNovember).length
+  const latestCount = photographs.filter(p => inEdition(p, editions[0].prefix)).length
+  const edition = editions.find(e => e.id === filter)
+  const coverIndex = (photo: Photograph) => edition ? Math.max(0, photo.views.findIndex(v => v.date.startsWith(edition.prefix))) : 0
   const viewCount = photographs.reduce((n, p) => n + p.views.length, 0)
-  const hero = photographs.find(p => p.id === 'iris') || photographs[0]
+  const hero = highlights[cover]
   const heroView = hero.views[0]
   const visible = useMemo(() => {
-    const search = query.trim().toLowerCase()
-    const result = photographs.filter(p => (filter === 'all' || (filter === 'november' ? updatedInNovember(p) : p.group === filter)) && (!search || `${p.title} ${p.catalog} ${p.description} ${p.views.map(v => v.rig).join(' ')} ${p.tags.join(' ')}`.toLowerCase().includes(search)))
+    const search = query.trim().toLowerCase().replace(/\s/g, '')
+    const result = photographs.filter(p => (filter === 'all' || (edition ? inEdition(p, edition.prefix) : p.group === filter)) && (!search || `${p.title} ${p.catalog} ${p.description} ${p.views.map(v => v.rig).join(' ')} ${p.tags.join(' ')}`.toLowerCase().replace(/\s/g, '').includes(search)))
     if (sort === 'title') result.sort((a, b) => a.title.localeCompare(b.title))
-    if (sort === 'latest') result.sort((a, b) => Math.max(...b.views.map(v => Date.parse(v.date))) - Math.max(...a.views.map(v => Date.parse(v.date))))
+    if (sort === 'latest') {
+      const latest = (photo: Photograph) => Math.max(...photo.views.filter(v => !edition || v.date.startsWith(edition.prefix)).map(v => Date.parse(v.date)))
+      result.sort((a, b) => latest(b) - latest(a))
+    }
     return result
-  }, [filter, query, sort])
+  }, [filter, query, sort, edition])
   const currentView: View | undefined = active?.views[viewIndex]
   const photoUrl = (photo?: Photograph | null, index = 0, video = false, explore = false, detail = false) => {
     const url = new URL(window.location.href)
-    if (photo) { url.searchParams.set('photo', photo.id); if (index) url.searchParams.set('view', photo.views[index].id); else url.searchParams.delete('view') }
+    if (edition) url.searchParams.set('edition', edition.id)
+    else url.searchParams.delete('edition')
+    if (photo) { url.searchParams.set('photo', photo.id); url.searchParams.set('view', photo.views[index].id) }
     else { url.searchParams.delete('photo'); url.searchParams.delete('view') }
     if (photo && detail) url.searchParams.set('media', 'detail')
     else if (photo && explore) url.searchParams.set('media', 'science')
@@ -66,11 +79,12 @@ function Atlas() {
     if (!active) return
     const pool = visible.some(p => p.id === active.id) ? visible : photographs
     const next = pool[(pool.findIndex(p => p.id === active.id) + direction + pool.length) % pool.length]
-    setActive(next); setExploring(false); setResolutionFocus(false); setViewIndex(0); setZoom(false); setWatching(false); setScience(false); window.history.replaceState({}, '', photoUrl(next))
+    setActive(next); setExploring(false); setResolutionFocus(false); setViewIndex(coverIndex(next)); setZoom(false); setWatching(false); setScience(false); window.history.replaceState({}, '', photoUrl(next, coverIndex(next)))
   }
   useEffect(() => {
     const restore = () => {
       const params = new URLSearchParams(window.location.search)
+      setFilter(editionFromUrl())
       const aliases: Record<string, string> = { 'blue-hour': 'iris', 'lagoon': 'lagoon', 'crescent': 'crescent', 'spiral': 'm81', 'dark-river': 'elephant-trunk', 'dark-dust': 'elephant-trunk', 'cosmic-garden': 'bubble', 'stellar-dust': 'rho-ophiuchi', 'red-emission': 'eagle', 'lagoon-wide': 'lagoon-trifid', 'north-america': 'north-america', 'cyan-rift': 'north-america', 'silver-island': 'm82', 'starfield': 'starfield', 'veil': 'veil' }
       const id = params.get('photo') || ''
       const photo = photographs.find(p => p.id === id || p.id === aliases[id]) || null
@@ -78,8 +92,8 @@ function Atlas() {
       setWatching(Boolean(photo && ['sun','moon'].includes(photo.id) && params.get('media') === 'video'))
       setScience(Boolean(photo && params.get('media') === 'science'))
       setExploring(Boolean(photo && params.get('media') === 'detail')); setResolutionFocus(Boolean(photo && params.get('media') === 'detail'))
-      if (!photo && window.location.hash) requestAnimationFrame(() => document.getElementById(window.location.hash.slice(1))?.scrollIntoView())
-      else if (!photo && window.location.pathname.startsWith('/gallery')) requestAnimationFrame(() => document.getElementById('collection')?.scrollIntoView())
+      if (!photo && window.location.hash) requestAnimationFrame(() => document.getElementById(window.location.hash.slice(1))?.scrollIntoView({ behavior: 'instant' }))
+      else if (!photo && window.location.pathname.startsWith('/gallery')) requestAnimationFrame(() => document.getElementById('collection')?.scrollIntoView({ behavior: 'instant' }))
     }
     restore(); window.addEventListener('popstate', restore)
     return () => window.removeEventListener('popstate', restore)
@@ -125,7 +139,14 @@ function Atlas() {
     window.history.replaceState({}, '', photoUrl(active, viewIndex))
     requestAnimationFrame(() => document.querySelector<HTMLElement>('.image-stage .fullres-launch')?.focus())
   }
-  const selectGroup = (id: string) => { setFilter(id); setQuery(''); document.getElementById('collection')?.scrollIntoView({ behavior: 'smooth' }) }
+  const filterBy = (id: string) => {
+    setFilter(id)
+    const url = new URL(location.href)
+    if (editions.some(e => e.id === id)) url.searchParams.set('edition', id)
+    else url.searchParams.delete('edition')
+    window.history.replaceState({}, '', url)
+  }
+  const selectGroup = (id: string) => { filterBy(id); setQuery(''); document.getElementById('collection')?.scrollIntoView({ behavior: 'smooth' }) }
 
   return <div className="site-shell atlas-site">
     <a className="skip-link" href="#collection">Skip to photographs</a>
@@ -134,12 +155,23 @@ function Atlas() {
       <nav aria-label="Primary navigation"><a href="#collections">Collections</a><a href="#collection">Gallery</a><a href="#science">Science</a><a className="nav-wallpapers" href="/wallpapers/" aria-label="Download wallpapers"><b aria-hidden="true">↓</b><span>Wallpapers</span></a><a className="nav-videos" href="#films"><span aria-hidden="true">▶</span> Sun & Moon videos</a><a className="nav-blog" href="/blog/">Blog</a><a href="/about/">About</a><a href="/work/">Work</a><button onClick={() => share()}>{shareLabel}</button></nav>
     </header>
     <main id="top">
-      <section className="hero">
-        <img src={heroView.src} srcSet={imageSrcSet(heroView)} sizes="100vw" alt="The blue Iris Nebula surrounded by intricate brown clouds of interstellar dust" fetchPriority="high"/>
+      <section className="hero winter-cover" data-cover={hero.id}>
+        <img key={hero.id} src={heroView.src} srcSet={imageSrcSet(heroView)} sizes="100vw" alt={hero.alt} fetchPriority="high"/>
         <div className="hero-vignette"/>
-        <div className="hero-edition"><span>Field notes / 2026</span><a href="#collection" onClick={() => { setFilter('november'); setQuery('') }}>The November collection <span>↘</span></a></div>
-        <div className="hero-copy"><p className="kicker"><span/> Deep sky, from Earth</p><h1>Light that traveled<br/><em>all this way.</em></h1><p className="intro">Dust that hides the stars. Clouds that make them.<br/>A personal atlas of the sky, one long exposure at a time.</p><div className="hero-actions"><a className="hero-watch" href="#films"><span aria-hidden="true">▶</span> Watch Sun & Moon videos</a><a className="hero-photos" href="#collections">Explore photographs <b>↓</b></a><a className="hero-wallpapers" href="/wallpapers/">Get wallpapers <b>↗</b></a></div></div>
-        <button className="hero-caption" onClick={() => openPhoto(hero)}><span>November / new finish</span><strong>The Iris Nebula</strong><small>NGC 7023 · {hoursLabel(heroView.hours) || 'Cepheus'} <b>↗</b></small></button>
+        <div className="hero-edition"><span>Field notes / 2026</span><a href="/gallery/?edition=december#collection">The December collection <span>↘</span></a></div>
+        <div className="hero-copy"><p className="kicker"><span/> Deep sky, from Earth</p><h1>Light that traveled<br/><em>all this way.</em></h1><p className="intro">Dust that hides the stars. Clouds that make them.<br/>A personal atlas of the sky, one long exposure at a time.</p><div className="hero-actions"><a className="hero-watch" href="/gallery/?edition=december#collection">Explore December <b>↓</b></a><a className="hero-photos" href="/gallery/">All photographs <b>↗</b></a></div></div>
+        <div className="cover-picker">
+          <button className="cover-title" onClick={() => openPhoto(hero)} aria-live="polite">
+            <span>0{cover + 1} / 0{highlights.length} · {hero.catalog}</span>
+            <strong>{hero.title} <b aria-hidden="true">↗</b></strong>
+          </button>
+          <div role="group" aria-label="December highlights">
+            {highlights.map((photo, i) =>
+              <button key={photo.id} aria-pressed={cover === i} aria-label={`Preview ${photo.title}`} onClick={() => setCover(i)}>
+                <img src={photo.views[0].thumb} alt="" />
+              </button>)}
+          </div>
+        </div>
         <div className="hero-bottom"><span>Photographs by Dr. Aous Abdo</span><span>{photographs.length} subjects · {viewCount} views · 5 films · Six collections</span></div>
       </section>
       <section className="starless-section" id="starless" aria-labelledby="starless-heading">
@@ -172,16 +204,16 @@ function Atlas() {
       <ScopeSpotlight />
       <section className="collection" id="collection">
         <header className="gallery-heading"><div><p className="section-number">02 / THE PHOTOGRAPHS</p><h2>The sky, collected.</h2></div><p>Open a photograph to explore the full frame,<br/>different telescopes, alternate palettes, and the science behind the light.</p></header>
-        <div className="gallery-toolbar"><div className="filters" aria-label="Filter photographs">{[{id:'all',title:'All subjects'},{id:'november',title:'November'},...groups].map(g => <button key={g.id} aria-pressed={filter === g.id} className={filter === g.id ? 'active' : ''} onClick={() => setFilter(g.id)}>{g.title}<span>{g.id === 'all' ? photographs.length : g.id === 'november' ? latestCount : photographs.filter(p => p.group === g.id).length}</span></button>)}</div><div className="gallery-tools"><label className="search-box"><span aria-hidden="true">⌕</span><input aria-label="Search photographs" type="search" value={query} onChange={e => setQuery(e.target.value)} placeholder="Find a nebula, galaxy, or telescope…"/></label><label className="sort-box"><span>Order</span><select aria-label="Sort photographs" value={sort} onChange={e => setSort(e.target.value)}><option value="curated">Curated</option><option value="latest">Latest finish</option><option value="title">A–Z</option></select></label><p className="results" role="status" aria-live="polite">{visible.length} {visible.length === 1 ? 'subject' : 'subjects'}{filter === 'november' && ' · added or refinished in November'}</p></div></div>
-        <div className="photo-grid">{visible.map((photo, index) => { const view = photo.views[0]; return <article className={`photo-card ${index % 7 === 0 ? 'wide' : ''}`} key={photo.id}>
-          <button className="photo-open" onClick={() => openPhoto(photo)} aria-label={`Open ${photo.title}`}><img src={view.thumb} srcSet={imageSrcSet(view)} sizes={index % 7 === 0 ? '(max-width: 700px) 100vw, 66vw' : '(max-width: 700px) 100vw, 33vw'} width={view.width} height={view.height} alt={photo.alt} loading="lazy"/><span className="photo-index">{photo.catalog}</span>{updatedInNovember(photo) ? <span className="new-label">November</span> : view.dateKind ? <span className="archive-label">Earlier work</span> : null}<span className="view-label">View photograph <b>↗</b></span></button>
-          <div className="photo-meta"><div><p className="photo-category">{groupName(photo.group)}</p><h3>{photo.title}</h3><p>{photo.caption}</p></div><button className="views-count" onClick={() => openPhoto(photo)} aria-label={`Explore ${photo.views.length} ${photo.views.length === 1 ? 'view' : 'views'} of ${photo.title}`}>{photo.views.length > 1 ? `${photo.views.length} views` : 'Full frame'} ↗</button></div>
+        <div className="gallery-toolbar"><div className="filters" aria-label="Filter photographs">{[{id:'all',title:'All subjects'},...editions,...groups].map(g => <button key={g.id} aria-pressed={filter === g.id} className={filter === g.id ? 'active' : ''} onClick={() => filterBy(g.id)}>{g.title}<span>{g.id === 'all' ? photographs.length : photographs.filter(p => 'prefix' in g ? inEdition(p, String(g.prefix)) : p.group === g.id).length}</span></button>)}</div><div className="gallery-tools"><label className="search-box"><span aria-hidden="true">⌕</span><input aria-label="Search photographs" type="search" value={query} onChange={e => setQuery(e.target.value)} placeholder="Find a nebula, galaxy, or telescope…"/></label><label className="sort-box"><span>Order</span><select aria-label="Sort photographs" value={sort} onChange={e => setSort(e.target.value)}><option value="curated">Curated</option><option value="latest">Latest finish</option><option value="title">A–Z</option></select></label><p className="results" role="status" aria-live="polite">{visible.length} {visible.length === 1 ? 'subject' : 'subjects'}{edition && ` · added or refinished in ${edition.title}`}</p></div></div>
+        <div className="photo-grid">{visible.map((photo, index) => { const i = coverIndex(photo), view = photo.views[i]; return <article className={`photo-card ${index % 7 === 0 ? 'wide' : ''}`} key={photo.id}>
+          <button className="photo-open" onClick={() => openPhoto(photo, i)} aria-label={`Open ${photo.title}`}><img className={view.height > view.width ? "portrait" : undefined} src={view.thumb} srcSet={imageSrcSet(view)} sizes={index % 7 === 0 ? '(max-width: 700px) 100vw, 66vw' : '(max-width: 700px) 100vw, 33vw'} width={view.width} height={view.height} alt={photo.alt} loading="lazy"/><span className="photo-index">{photo.catalog}</span>{view.date.startsWith(editions[0].prefix) ? <span className="new-label">December</span> : view.dateKind ? <span className="archive-label">Earlier work</span> : null}<span className="view-label">View photograph <b>↗</b></span></button>
+          <div className="photo-meta"><div><p className="photo-category">{groupName(photo.group)}</p><h3>{photo.title}</h3><p>{photo.caption}</p></div><button className="views-count" onClick={() => openPhoto(photo, i)} aria-label={`Explore ${photo.views.length} ${photo.views.length === 1 ? 'view' : 'views'} of ${photo.title}`}>{photo.views.length > 1 ? `${photo.views.length} views` : 'Full frame'} ↗</button></div>
           {['sun','moon'].includes(photo.id) && <button className="card-video-button" onClick={() => openPhoto(photo, 0, true)}><span><b aria-hidden="true">▶</b> Watch {photo.id === 'sun' ? 'Sun' : 'Moon'} videos</span><small>2 videos ↗</small></button>}
         </article>})}</div>
-        {!visible.length && <div className="empty-state"><h3>No photographs found.</h3><p>Try a catalog number such as M42, a target name, or a telescope.</p><button onClick={() => { setQuery(''); setFilter('all') }}>Show the whole sky ↗</button></div>}
+        {!visible.length && <div className="empty-state"><h3>No photographs found.</h3><p>Try a catalog number such as M42, a target name, or a telescope.</p><button onClick={() => { setQuery(''); filterBy('all') }}>Show the whole sky ↗</button></div>}
         <div className="gallery-end"><span>Every photograph starts with time under the sky.</span><a href="#collections">Back to collections ↑</a></div>
       </section>
-      <section className="manifesto" id="about"><p className="section-number">03 / BEHIND THE LIGHT</p><div><h2>These are<br/><em>old photons.</em></h2><p>Collected from my backyard and under darker skies, then calibrated, stacked, and carefully processed until the invisible starts to show.</p><p>Different telescopes reveal different scales. Different palettes help us see different structures. Here, those views live together, so you can explore each subject beyond a single frame.</p><a className="text-link" href="/about/">Read the story behind One More Photon ↗</a><br/><a className="text-link" href={archiveUrl} target="_blank" rel="noreferrer">Visit the Google Photos archive ↗</a></div><aside><span>Latest update</span><strong>2026</strong><small>Updated in November<br/>{latestCount} subjects added or revisited</small></aside></section>
+      <section className="manifesto" id="about"><p className="section-number">03 / BEHIND THE LIGHT</p><div><h2>These are<br/><em>old photons.</em></h2><p>Collected from my backyard and under darker skies, then calibrated, stacked, and carefully processed until the invisible starts to show.</p><p>Different telescopes reveal different scales. Different palettes help us see different structures. Here, those views live together, so you can explore each subject beyond a single frame.</p><a className="text-link" href="/about/">Read the story behind One More Photon ↗</a><br/><a className="text-link" href={archiveUrl} target="_blank" rel="noreferrer">Visit the Google Photos archive ↗</a></div><aside><span>Latest update</span><strong>2026</strong><small>Updated in December<br/>{latestCount} subjects added or revisited</small></aside></section>
       <section className="universe" id="universe"><header className="universe-head"><p className="section-number">04 / ELSEWHERE</p><div><h2>Photography is<br/>only one orbit.</h2><p>The wider trail—from nuclear structure to gamma-ray astronomy, stellar evolution, and the places where science meets reflection.</p></div></header><div className="project-grid">{relatedProjects.map((project, index) => <a className={`project-card ${project.className}`} href={project.url} target="_blank" rel="noreferrer" key={project.title}><span className="project-bg" style={{backgroundImage:`url(${project.image})`}} aria-hidden="true"/><span className="project-no">0{index+1}</span><div><small>{project.label}</small><h3>{project.title}</h3><p>{project.description}</p></div><b>Visit project ↗</b></a>)}</div><div className="wider-orbit"><div className="orbit-label"><span className="orbit-dot"/><p>Wider orbit</p></div>{widerProjects.map(p => <a href={p.url} target="_blank" rel="noreferrer" key={p.title}><div><h3>{p.title}</h3><p>{p.note}</p></div><span>↗</span></a>)}</div></section>
     </main>
     <footer><div className="footer-mark"><span className="orbit-dot"/> AA</div><p>Astrophotography by Dr. Aous Abdo<br/><span>Made on Earth from ancient light.</span></p><div><button onClick={() => share()} aria-live="polite">{shareLabel}</button><a href="#top">Back to the stars ↑</a></div></footer>

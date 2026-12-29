@@ -135,7 +135,7 @@
     "sources": []
   },
   "rho-ophiuchi": {
-    "notice": "Compare blue reflection clouds, warmer illuminated dust, dark lanes, and the compact stellar gathering of M4.",
+    "notice": "Follow the blue light into the dark lanes. Switch to the wider view to find the compact cluster M4.",
     "explain": "This rich field combines different light sources and very different depths. Nearby dust redirects light from stars of different colors and hides background stars along thicker sight lines. Young stars are forming within the broader Rho Ophiuchi cloud complex. M4, by contrast, is an old globular cluster much farther away, superposed in the same view. Its proximity to the clouds on the screen does not mean that it belongs to their young stellar population.",
     "reveal": "One photograph places a nearby stellar nursery beside an ancient, much more distant cluster.",
     "sources": [
@@ -340,6 +340,48 @@
     "notice": "Follow the dark cloud's elongated outline and compare the number of stars inside it with the surrounding field.",
     "explain": "In this LDN 772 field, the cloud's most direct signature is what it does to background starlight. Dust can redden a moderately obscured star or remove it from optical view when the column becomes thicker. Stars still seen within the outline can lie in front of the cloud or along clearer paths through it. The animal-like silhouette is a projected pattern of opacity, not a measured three-dimensional boundary or evidence that the material has one uniform density.",
     "reveal": "The photograph detects this cloud through light that fails to reach us; the visible stars help reveal where the obstruction lies.",
+    "sources": []
+  },
+  "heart-soul": {
+    "notice": "Trace the red edges of the two cavities, then look for small dark pillars on their inner walls.",
+    "explain": "The brightest threads often appear where we look along a wall of gas rather than straight through it. Hot stars inside these regions ionize hydrogen. When electrons rejoin the protons, some of the energy comes out as red light. Denser knots of dust and gas can shelter material behind them, leaving dark fingers that point back toward the stars.",
+    "reveal": "An apparently empty center can still be full of gas. The bright rim is where we see more of it along the same line of sight.",
+    "sources": []
+  },
+  "thors-helmet": {
+    "notice": "Follow the blue-green arc until it breaks into wisps on either side.",
+    "explain": "A fast stellar wind sweeps up slower gas around the star. Where that material piles up, the shell shines brightly. A line of sight that just grazes the shell crosses more glowing gas than one through its center. The thin rim stands out even though the bubble extends toward us and away from us.",
+    "reveal": "The helmet is a bubble. Its bright outline comes partly from looking along the edge of the shell.",
+    "sources": []
+  },
+  "owl-and-m108": {
+    "notice": "Compare the two dusky eyes in the round blue disk with the ragged outline of M108.",
+    "explain": "The Owl glows because a hot stellar remnant illuminates gas the star expelled. The eyes are directions where we see less light from that gas. M108 shines mostly with the combined light of distant stars. It fits into a similar patch of sky only because it is so much farther away.",
+    "reveal": "The little blue disk belongs to one star. The thin streak beside it contains a galaxy of stars.",
+    "sources": []
+  },
+  "flaming-star": {
+    "notice": "Look for a blue curl against the red glow, then cross the field to the darker shapes in IC 410.",
+    "explain": "Two processes can light up the same cloud. Dust scatters light from nearby stars, while hydrogen emits its own red light after ionization and recombination. Adding a narrow band of hydrogen light to a broadband photograph makes the glowing gas easier to follow through the field of stars.",
+    "reveal": "The blue and red filaments can overlap because dust reflects light while the gas itself glows.",
+    "sources": []
+  },
+  "ghost-cassiopeia": {
+    "notice": "Compare the sharp tip of IC 63 with the much softer fringe of IC 59.",
+    "explain": "Ultraviolet radiation from the star strips electrons from hydrogen. As they recombine, the gas emits light at particular wavelengths. Dust can also scatter the star’s light toward us. A filter that favors emission lines brings out the red front but can make the reflected component harder to see.",
+    "reveal": "The ghost’s edge is the part of the cloud most directly exposed to the light of its neighbor.",
+    "sources": []
+  },
+  "sculptor": {
+    "notice": "Follow the dark interruptions in the light on either side of the nucleus.",
+    "explain": "A face-on view would spread the stars and dust across a broad disk. Here the disk is tilted, so many layers overlap in the same direction. Dust in front of a bright patch absorbs and scatters the starlight. The sharpest dark lanes show where that contrast is strongest, not necessarily where the most dust lies.",
+    "reveal": "The bright middle of this galaxy makes an especially good backlight for its own dust.",
+    "sources": []
+  },
+  "leo-pair": {
+    "notice": "Compare the narrow oval of M65 above with the broader glow of M66 below.",
+    "explain": "Imagine tipping a round dinner plate away from you. The narrow dimension shrinks with the tilt, while the long dimension hardly changes. A similar projection affects the disks of galaxies. That is why a slender spindle and a much rounder glow can both be spirals, even before we consider differences in their arms.",
+    "reveal": "The apparent width of a galaxy depends as much on our viewing angle as on its shape.",
     "sources": []
   }
 }

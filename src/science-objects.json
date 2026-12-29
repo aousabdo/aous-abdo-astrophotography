@@ -322,5 +322,47 @@
     "where": "Milky Way",
     "lead": "LDN 772 is seen through its effect on background starlight. A dark cloud can contain abundant gas and dust even when little visible light escapes toward us.",
     "topic": "dust"
+  },
+  "heart-soul": {
+    "kind": "Star-forming regions",
+    "where": "Cassiopeia",
+    "topic": "emission",
+    "lead": "Two glowing clouds share a wide field in Cassiopeia. Their edges mark places where young stars meet the gas and dust that formed them."
+  },
+  "thors-helmet": {
+    "kind": "Wind-blown nebula",
+    "where": "Canis Major",
+    "topic": "wind",
+    "lead": "A massive star drives a fast wind into older material around it. The collision gives Thor’s Helmet its bright curved shell."
+  },
+  "owl-and-m108": {
+    "kind": "Planetary nebula and spiral galaxy",
+    "where": "Ursa Major",
+    "topic": "planetary",
+    "lead": "M97 is an expanding shell within the Milky Way. M108 lies far beyond it, a spiral disk viewed nearly edge-on."
+  },
+  "flaming-star": {
+    "kind": "Emission and reflection nebulae",
+    "where": "Auriga",
+    "topic": "emission",
+    "lead": "A field in Auriga brings together the Flaming Star Nebula and the gas and dust of IC 410. Both clouds are lit by hot stars."
+  },
+  "ghost-cassiopeia": {
+    "kind": "Illuminated clouds",
+    "where": "Cassiopeia",
+    "topic": "emission",
+    "lead": "Light from Gamma Cassiopeiae reaches two nearby clouds. IC 63 has a particularly bright edge on the side facing the star."
+  },
+  "sculptor": {
+    "kind": "Spiral galaxy",
+    "where": "Sculptor",
+    "topic": "galaxy",
+    "lead": "NGC 253 is a spiral galaxy seen at a steep angle. Its dust appears especially prominent where it cuts across the brighter central light."
+  },
+  "leo-pair": {
+    "kind": "Pair of spiral galaxies",
+    "where": "Leo",
+    "topic": "galaxy",
+    "lead": "The disks of M65 and M66 meet our line of sight at different angles. Their shapes offer two perspectives on spiral structure."
   }
 }

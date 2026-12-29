@@ -1,0 +1,435 @@
+{
+  "subjects": [
+    {
+      "id": "heart-soul",
+      "title": "Heart and Soul",
+      "catalog": "IC 1805 · IC 1848",
+      "group": "emission",
+      "caption": "Two stellar nurseries in a single mosaic.",
+      "description": "The Soul sits low on the left. Follow the faint red filaments up to the Heart on the right, then zoom into the dark pillars along its inner rim.",
+      "alt": "Red swirls around the teal centers of the Soul at lower left and the Heart at upper right.",
+      "tags": [
+        "IC1805",
+        "IC1848"
+      ]
+    },
+    {
+      "id": "thors-helmet",
+      "title": "Thor’s Helmet",
+      "catalog": "NGC 2359",
+      "group": "emission",
+      "caption": "A bubble with wings, blown by a single star.",
+      "description": "Start at the thin blue rim of the helmet. The two wings extend well beyond it. Compare the FLT 120 close-up with the field of stars in the Origin view.",
+      "alt": "A turquoise bubble fringed by two wispy wings and a pink ridge.",
+      "tags": [
+        "NGC2359"
+      ]
+    },
+    {
+      "id": "owl-and-m108",
+      "title": "The Owl and the Galaxy",
+      "catalog": "M97 · M108",
+      "group": "emission",
+      "caption": "One star’s last envelope beside an entire galaxy.",
+      "description": "On the left, two dim patches give the Owl its eyes. Across the frame, the thin streak on the right is M108. The apparent neighbors are separated by a gulf of space.",
+      "alt": "The round blue Owl Nebula on the left and a thin, tilted galaxy on the right.",
+      "tags": [
+        "M97",
+        "M108"
+      ]
+    },
+    {
+      "id": "flaming-star",
+      "title": "The Flaming Star and the Tadpoles",
+      "catalog": "IC 405 · IC 410",
+      "group": "emission",
+      "caption": "A trail of bright stars between two red clouds.",
+      "description": "Look for the blue threads woven into the Flaming Star at upper right. Across the star field, fingerlike shadows reach into the glow of IC 410.",
+      "alt": "Two red nebulae diagonally opposite each other across a field of bright blue and gold stars.",
+      "tags": [
+        "IC405",
+        "IC410"
+      ]
+    },
+    {
+      "id": "ghost-cassiopeia",
+      "title": "The Ghost of Cassiopeia",
+      "catalog": "IC 63 · IC 59",
+      "group": "emission",
+      "caption": "Two faint clouds in the glare of Gamma Cassiopeiae.",
+      "description": "A bright star anchors the field below the red wisps. Switch to the close-up to follow the sharp tip of IC 63 back into the broader cloud.",
+      "alt": "A bright white star below a red, pointed cloud and its fainter neighbor.",
+      "tags": [
+        "IC63",
+        "IC59"
+      ]
+    },
+    {
+      "id": "sculptor",
+      "title": "The Sculptor Galaxy",
+      "catalog": "NGC 253",
+      "group": "galaxies",
+      "caption": "A tilted disk threaded with dust.",
+      "description": "Start at the warm center and follow the mottled band toward either end. Switch to the wider frame to see how far the faint outer disk extends.",
+      "alt": "A long, gold spiral galaxy slanting down to the right, crossed by dark lanes.",
+      "tags": [
+        "NGC253"
+      ]
+    },
+    {
+      "id": "leo-pair",
+      "title": "Two Spirals in Leo",
+      "catalog": "M65 · M66",
+      "group": "galaxies",
+      "caption": "Two galaxies, two different tilts.",
+      "description": "M65 is the thinner streak above. Below and a little to the right, M66 shows more of its face. North is to the left in this view.",
+      "alt": "Two small spiral galaxies against a dark vertical field, M65 above M66.",
+      "tags": [
+        "M65",
+        "M66"
+      ]
+    }
+  ],
+  "views": {
+    "heart-soul": [
+      {
+        "id": "dec26-heart-soul",
+        "label": "Two-telescope mosaic",
+        "rig": "Askar SQA85 + SQA55",
+        "hours": 16.97,
+        "acquisition": "11 h 10 min of Hα and 5 h 48 min of O III + S II. Exposure varies across the mosaic.",
+        "date": "2026-12-28",
+        "width": 15456,
+        "height": 10016,
+        "src": "/december/frames/heart-soul.jpg",
+        "thumb": "/december/frames/heart-soul-900.jpg"
+      }
+    ],
+    "thors-helmet": [
+      {
+        "id": "dec26-helmet",
+        "label": "The bubble · detail",
+        "rig": "William Optics FLT 120",
+        "hours": 5.25,
+        "acquisition": "Dec 23 and 25, 2026 · Optolong L-Ultimate",
+        "date": "2026-12-28",
+        "width": 3000,
+        "height": 2400,
+        "src": "/december/frames/helmet.jpg",
+        "thumb": "/december/frames/helmet-900.jpg",
+        "astrobin": "https://app.astrobin.com/i/oruajy"
+      },
+      {
+        "id": "dec26-helmet-field",
+        "label": "Full field",
+        "rig": "William Optics FLT 120",
+        "hours": 5.25,
+        "acquisition": "Dec 23 and 25, 2026 · Optolong L-Ultimate",
+        "date": "2026-12-28",
+        "width": 5984,
+        "height": 3888,
+        "src": "/december/frames/helmet-field.jpg",
+        "thumb": "/december/frames/helmet-field-900.jpg",
+        "astrobin": "https://app.astrobin.com/i/oruajy"
+      },
+      {
+        "id": "dec26-helmet-origin",
+        "label": "Wings up",
+        "rig": "Celestron Origin",
+        "hours": 8,
+        "acquisition": "Dec 19 and 23, 2026 · 339 min unfiltered and 141 min through the Antlia Triband",
+        "date": "2026-12-24",
+        "width": 2124,
+        "height": 3776,
+        "src": "/december/frames/helmet-origin.jpg",
+        "thumb": "/december/frames/helmet-origin-900.jpg"
+      }
+    ],
+    "m51": [
+      {
+        "id": "dec26-whirlpool",
+        "label": "The spiral and its companion",
+        "rig": "Celestron Origin",
+        "hours": 6.72,
+        "acquisition": "May 8, Aug 18 and Dec 25, 2026 · 403 × 60 s",
+        "date": "2026-12-28",
+        "width": 1800,
+        "height": 1300,
+        "src": "/december/frames/whirlpool.jpg",
+        "thumb": "/december/frames/whirlpool-900.jpg"
+      },
+      {
+        "id": "dec26-whirlpool-field",
+        "label": "Full field",
+        "rig": "Celestron Origin",
+        "hours": 6.72,
+        "acquisition": "May 8, Aug 18 and Dec 25, 2026 · 403 × 60 s",
+        "date": "2026-12-28",
+        "width": 3732,
+        "height": 2076,
+        "src": "/december/frames/whirlpool-field.jpg",
+        "thumb": "/december/frames/whirlpool-field-900.jpg"
+      },
+      {
+        "id": "dec26-whirlpool-flt",
+        "label": "Tidal plume · detail",
+        "rig": "William Optics FLT 120",
+        "hours": 5.25,
+        "acquisition": "Dec 18–19, 2026 · 63 × 300 s · unfiltered",
+        "date": "2026-12-21",
+        "width": 1244,
+        "height": 1658,
+        "src": "/december/frames/whirlpool-flt.jpg",
+        "thumb": "/december/frames/whirlpool-flt-900.jpg",
+        "astrobin": "https://app.astrobin.com/i/gycyio"
+      }
+    ],
+    "witch-head": [
+      {
+        "id": "dec26-witch",
+        "label": "Broadband dust",
+        "rig": "Askar SQA55",
+        "hours": 2.1,
+        "acquisition": "51 exposures · unfiltered",
+        "date": "2026-12-28",
+        "width": 5922,
+        "height": 4000,
+        "src": "/december/frames/witch.jpg",
+        "thumb": "/december/frames/witch-900.jpg"
+      }
+    ],
+    "flaming-star": [
+      {
+        "id": "dec26-flaming-star",
+        "label": "Broadband + Hα",
+        "rig": "Celestron C11 + HyperStar",
+        "hours": null,
+        "acquisition": "Up to 11 h 18 min unfiltered, with 4 h 40 min of dual-band data for the red emission. Coverage varies across the field.",
+        "date": "2026-12-28",
+        "width": 5928,
+        "height": 3928,
+        "src": "/december/frames/flaming-star.jpg",
+        "thumb": "/december/frames/flaming-star-900.jpg",
+        "astrobin": "https://app.astrobin.com/i/155yj8"
+      }
+    ],
+    "m81": [
+      {
+        "id": "dec26-m81",
+        "label": "Dust and hydrogen · LRGB + Hα",
+        "rig": "Askar SQA85",
+        "hours": 32.2,
+        "acquisition": "17 h 27 min of LRGB plus 14 h 45 min of Hα",
+        "date": "2026-12-28",
+        "width": 9208,
+        "height": 5732,
+        "src": "/december/frames/m81.jpg",
+        "thumb": "/december/frames/m81-900.jpg"
+      },
+      {
+        "id": "dec26-m81-wide",
+        "label": "Wide field · S II + O III",
+        "rig": "Askar SQA55",
+        "hours": 6.15,
+        "acquisition": "Dec 23 and 25, 2026 · Askar D2",
+        "date": "2026-12-28",
+        "width": 7114,
+        "height": 5254,
+        "src": "/december/frames/m81-wide.jpg",
+        "thumb": "/december/frames/m81-wide-900.jpg"
+      }
+    ],
+    "sculptor": [
+      {
+        "id": "dec26-sculptor",
+        "label": "Dust lanes · detail",
+        "rig": "Celestron Origin",
+        "hours": 2.18,
+        "acquisition": "Six nights · 131 × 60 s",
+        "date": "2026-12-28",
+        "width": 2600,
+        "height": 1500,
+        "src": "/december/frames/sculptor.jpg",
+        "thumb": "/december/frames/sculptor-900.jpg"
+      },
+      {
+        "id": "dec26-sculptor-field",
+        "label": "Full field",
+        "rig": "Celestron Origin",
+        "hours": 2.18,
+        "acquisition": "Six nights · 131 × 60 s",
+        "date": "2026-12-28",
+        "width": 3712,
+        "height": 1992,
+        "src": "/december/frames/sculptor-field.jpg",
+        "thumb": "/december/frames/sculptor-field-900.jpg"
+      }
+    ],
+    "ghost-cassiopeia": [
+      {
+        "id": "dec26-ghost-cas",
+        "label": "Gamma Cassiopeiae field",
+        "rig": "Celestron C11 + HyperStar",
+        "hours": 2.83,
+        "acquisition": "Dec 25, 2026 · 34 × 300 s · L-eXtreme",
+        "date": "2026-12-28",
+        "width": 6128,
+        "height": 4032,
+        "src": "/december/frames/ghost-cas.jpg",
+        "thumb": "/december/frames/ghost-cas-900.jpg",
+        "astrobin": "https://app.astrobin.com/i/i2299l"
+      },
+      {
+        "id": "dec26-ghost-detail",
+        "label": "IC 63 and IC 59 · detail",
+        "rig": "Celestron C11 + HyperStar",
+        "hours": 2.83,
+        "acquisition": "Dec 25, 2026 · 34 × 300 s · L-eXtreme",
+        "date": "2026-12-28",
+        "width": 3280,
+        "height": 1660,
+        "src": "/december/frames/ghost-detail.jpg",
+        "thumb": "/december/frames/ghost-detail-900.jpg",
+        "astrobin": "https://app.astrobin.com/i/i2299l"
+      }
+    ],
+    "owl-and-m108": [
+      {
+        "id": "dec26-owl",
+        "label": "The pair · detail",
+        "rig": "William Optics FLT 120",
+        "hours": 5.75,
+        "acquisition": "Dec 23 and 25, 2026 · Optolong L-Ultimate",
+        "date": "2026-12-28",
+        "width": 4400,
+        "height": 2750,
+        "src": "/december/frames/owl.jpg",
+        "thumb": "/december/frames/owl-900.jpg",
+        "astrobin": "https://app.astrobin.com/i/hpzn6r"
+      },
+      {
+        "id": "dec26-owl-field",
+        "label": "Full field",
+        "rig": "William Optics FLT 120",
+        "hours": 5.75,
+        "acquisition": "Dec 23 and 25, 2026 · Optolong L-Ultimate",
+        "date": "2026-12-28",
+        "width": 5936,
+        "height": 3824,
+        "src": "/december/frames/owl-field.jpg",
+        "thumb": "/december/frames/owl-field-900.jpg",
+        "astrobin": "https://app.astrobin.com/i/hpzn6r"
+      }
+    ],
+    "rho-ophiuchi": [
+      {
+        "id": "dec26-rho",
+        "label": "IC 4603 and IC 4604",
+        "rig": "William Optics FLT 120",
+        "hours": 2.08,
+        "acquisition": "Sep 6, 7 and 9, 2026 · 25 × 300 s · unfiltered",
+        "date": "2026-12-28",
+        "width": 7886,
+        "height": 5249,
+        "src": "/december/frames/rho.jpg",
+        "thumb": "/december/frames/rho-900.jpg"
+      }
+    ],
+    "elephant-trunk": [
+      {
+        "id": "dec26-ic1396",
+        "label": "IC 1396 · wide field",
+        "rig": "Askar SQA55",
+        "hours": 2.05,
+        "acquisition": "41 × 180 s · L-eXtreme",
+        "date": "2026-12-28",
+        "width": 4734,
+        "height": 3960,
+        "src": "/december/frames/ic1396.jpg",
+        "thumb": "/december/frames/ic1396-900.jpg"
+      }
+    ],
+    "cave": [
+      {
+        "id": "dec26-cave",
+        "label": "NY Cephei field",
+        "rig": "Askar SQA55",
+        "hours": 2.83,
+        "acquisition": "Sep 6–7, 2026 · 34 × 300 s · unfiltered",
+        "date": "2026-12-28",
+        "width": 5896,
+        "height": 4032,
+        "src": "/december/frames/cave.jpg",
+        "thumb": "/december/frames/cave-900.jpg"
+      }
+    ],
+    "ngc891": [
+      {
+        "id": "dec26-ngc891",
+        "label": "Dust lane · detail",
+        "rig": "Celestron Origin",
+        "hours": 5.77,
+        "acquisition": "Unfiltered · north up",
+        "date": "2026-12-24",
+        "width": 1500,
+        "height": 1000,
+        "src": "/december/frames/ngc891.jpg",
+        "thumb": "/december/frames/ngc891-900.jpg"
+      },
+      {
+        "id": "dec26-ngc891-field",
+        "label": "Full field",
+        "rig": "Celestron Origin",
+        "hours": 5.77,
+        "acquisition": "Unfiltered · north up",
+        "date": "2026-12-24",
+        "width": 3800,
+        "height": 2080,
+        "src": "/december/frames/ngc891-field.jpg",
+        "thumb": "/december/frames/ngc891-field-900.jpg"
+      }
+    ],
+    "cygnus": [
+      {
+        "id": "dec26-butterfly",
+        "label": "IC 1318 · beside Sadr",
+        "rig": "William Optics FLT 120",
+        "hours": 3.92,
+        "acquisition": "Sep 2–3, 2026 · 47 × 300 s · L-Ultimate",
+        "date": "2026-12-28",
+        "width": 7890,
+        "height": 4988,
+        "src": "/december/frames/butterfly.jpg",
+        "thumb": "/december/frames/butterfly-900.jpg"
+      }
+    ],
+    "leo-pair": [
+      {
+        "id": "dec26-leo-field",
+        "label": "M65 and M66 · north left",
+        "rig": "Celestron Origin",
+        "hours": 0.3,
+        "acquisition": "Feb 12, 2026 · 24 × 45 s",
+        "date": "2026-12-28",
+        "width": 1472,
+        "height": 2208,
+        "src": "/december/frames/leo-field.jpg",
+        "thumb": "/december/frames/leo-field-900.jpg"
+      }
+    ],
+    "ic4756": [
+      {
+        "id": "dec26-ic4756",
+        "label": "Cluster portrait · north up",
+        "rig": "Celestron Origin",
+        "hours": 0.7,
+        "acquisition": "Jun 2, 2026 · 42 × 60 s · Antlia Triband",
+        "date": "2026-12-28",
+        "width": 2300,
+        "height": 1600,
+        "src": "/december/frames/ic4756.jpg",
+        "thumb": "/december/frames/ic4756-900.jpg"
+      }
+    ]
+  }
+}

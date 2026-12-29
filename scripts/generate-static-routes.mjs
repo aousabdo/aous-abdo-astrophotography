@@ -38,9 +38,9 @@ async function emit(route, metadata) {
 
 await emit('gallery', {
   title: 'Gallery — One More Photon',
-  description: 'Explore the November 2026 collection, dark and glowing nebulae, galaxies, star fields, and Sun and Moon videos by Dr. Aous Abdo.',
+  description: 'Explore the December 2026 collection, dark and glowing nebulae, galaxies, star fields, and Sun and Moon videos by Dr. Aous Abdo.',
   pathname: '/gallery/',
-  image: `${siteUrl}/astro/dark-shark-nebula-flt120.jpg`,
+  image: `${siteUrl}/december/frames/heart-soul.jpg`,
 })
 
 await emit('wallpapers', {

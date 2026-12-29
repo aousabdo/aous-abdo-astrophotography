@@ -550,3 +550,79 @@ body.lightbox-open { overflow: hidden; }
 @media(max-width:700px){.atlas-site .topbar{padding-inline:14px}.atlas-site .topbar .wordmark{font-size:12px;column-gap:8px;max-width:145px}.atlas-site .topbar .wordmark small{max-width:120px;font-size:6px;letter-spacing:.08em;line-height:1.5}.atlas-site .topbar nav{gap:6px}.atlas-site .topbar nav .nav-wallpapers{display:inline-flex;border:1px solid #60786d;width:32px;height:40px;justify-content:center;padding:0;flex:none}.atlas-site .topbar nav .nav-wallpapers span{display:none}.atlas-site .topbar nav .nav-wallpapers b{font-size:19px}.atlas-site .topbar nav a.nav-videos{font-size:11px;padding:0 9px;gap:5px}.atlas-site .hero-actions .hero-wallpapers{font-size:12px;min-height:44px;padding:0 13px}.atlas-site .hero-actions{gap:8px}.atlas-site .hero-copy{padding-bottom:10px}}
 .atlas-site .film-options { flex-wrap:wrap; }
 .atlas-site .film-post-link { display:block;padding-bottom:0;color:#f0c987; }
+
+/* December cover: visitors choose the photograph; nothing advances on a timer. */
+.atlas-site .winter-cover { min-height: 710px; padding-bottom: clamp(88px, 12vh, 140px); }
+.atlas-site .winter-cover > img { object-position: 60% 42%; animation-duration: .7s; }
+@media(min-width:991px) {
+  .atlas-site .winter-cover:is([data-cover="m51"], [data-cover="thors-helmet"]) > img {
+    width: 72%; left: 28%; object-position: 50% 62%;
+    mask-image: linear-gradient(90deg, transparent, black 32%);
+  }
+  .atlas-site .winter-cover[data-cover="m51"] > img { width: 64%; left:36%; }
+  .atlas-site .winter-cover[data-cover="witch-head"] > img { object-position: 50% 75%; }
+}
+.atlas-site .winter-cover .hero-vignette {
+  background: linear-gradient(0deg, #050607 0%, rgba(3,5,8,.6) 18%, transparent 66%),
+    linear-gradient(90deg, rgba(3,5,8,.6), transparent 70%), linear-gradient(#050607a6, transparent 30%);
+}
+.atlas-site .winter-cover .hero-edition { top: 116px; }
+.atlas-site .cover-picker {
+  position: absolute; right: clamp(22px, 4vw, 70px); bottom: auto;
+  align-self: flex-end; width: clamp(286px, 25vw, 392px);
+}
+.atlas-site .cover-picker button { background: transparent; cursor: pointer; padding: 0; }
+.atlas-site .cover-picker .cover-title { display:block; text-align:left; width:100%; padding: 12px 0 16px; }
+.cover-title span { color: #c2d5dc; font: 400 10px/1.5 var(--mono); letter-spacing: .08em; text-transform: uppercase; }
+.cover-title strong { display: block; margin-top: 6px; font: 300 clamp(24px, 2vw, 33px)/1.04 var(--serif); letter-spacing: -.025em; }
+.cover-title b { font: 400 17px var(--sans); color: var(--blue); }
+.cover-picker [role="group"] { display:grid; grid-template-columns: repeat(5, 1fr); gap: 7px; }
+.cover-picker [role="group"] button { min-width:0; min-height:44px; aspect-ratio:1.1; overflow:hidden; border-radius:4px; outline:1px solid #ffffff40; }
+.cover-picker [role="group"] button[aria-pressed="true"] { outline: 2px solid var(--paper); outline-offset: 2px; }
+.cover-picker [role="group"] img { width:100%; height:100%; display:block; object-fit:cover; transition: transform .45s ease; }
+.cover-picker [role="group"] button:hover img { transform:scale(1.12); }
+.atlas-site .cover-picker button:focus-visible { outline: 2px solid var(--blue); outline-offset:4px; }
+.atlas-site .winter-cover .hero-copy { max-width: 64%; }
+.atlas-site .winter-cover h1 { font-size: clamp(64px, 8vw, 138px); }
+.atlas-site .winter-cover .intro { margin-bottom: 22px; }
+.atlas-site .photo-card.wide .photo-open:has(.new-label) { aspect-ratio: 8 / 3; }
+.atlas-site .photo-card .photo-open:has(.new-label) img { object-fit:cover; }
+.atlas-site .photo-card .photo-open:has(.new-label) img.portrait { object-fit:contain; }
+.atlas-site .photo-card.wide .photo-open:has(.new-label) img { object-position:50% 51%; }
+@media (max-width:900px) {
+  .atlas-site .photo-card.wide .photo-open:has(.new-label) { aspect-ratio: 3/2; }
+}
+.atlas-site .photo-open:has(.new-label) { background:#080a0c; }
+@media (max-width: 990px) {
+  .atlas-site .winter-cover { min-height: 825px; padding-bottom:240px; }
+  .atlas-site .winter-cover .hero-copy { max-width:100%; }
+  .atlas-site .cover-picker { left:6vw; bottom:76px; width: 310px; }
+  .atlas-site .winter-cover h1 { font-size:clamp(60px, 10vw, 86px); }
+}
+@media (max-width: 700px) {
+  .atlas-site .winter-cover { height:100svh; min-height:785px; padding:200px 22px 222px; }
+  .atlas-site .winter-cover > img { height: 69%; object-position: 66% 40%; }
+  .atlas-site .winter-cover[data-cover="m51"] > img, .atlas-site .winter-cover[data-cover="thors-helmet"] > img { object-position:50% center; }
+  .atlas-site .winter-cover .hero-vignette { background:linear-gradient(#050607c9 0%, transparent 30%, #05060770 46%, #050607 69%); }
+  .atlas-site .winter-cover .hero-edition { top:99px; }
+  .atlas-site .winter-cover h1 { font-size: 12.65vw; line-height:.94; }
+  .atlas-site .winter-cover .intro { font-size:14px; margin:16px 0; }
+  .atlas-site .winter-cover .hero-actions { flex-direction: row; flex-wrap: nowrap; max-width:none; }
+  .atlas-site .winter-cover .hero-actions a { min-height:44px; padding:0 11px; gap:8px; font-size:12px; }
+  .atlas-site .cover-picker { left:22px; width:min(330px, 100% - 44px); bottom:72px; }
+  .atlas-site .cover-picker .cover-title { padding-bottom: 10px; }
+  .cover-title strong { font-size:22px; }
+  .atlas-site #collection { padding-top: 26px; scroll-margin-top: 76px; }
+  .atlas-site .gallery-heading { margin-bottom: 18px; }
+  .atlas-site .gallery-heading h2 { font-size: 39px; margin-top: 12px; }
+  .atlas-site .gallery-heading > p { display:none; }
+  .atlas-site .gallery-toolbar { padding-top: 14px; }
+  .atlas-site .filters { flex-wrap:nowrap; overflow-x:auto; padding-bottom:6px; }
+  .atlas-site .filters button { flex-shrink:0; font-size:11px; }
+  .atlas-site .gallery-tools { gap:10px; margin:8px 0 0; padding-bottom:14px; }
+  .atlas-site .gallery-tools .results { margin:0; text-align:left; }
+}
+@media(prefers-reduced-motion: reduce) {
+  .atlas-site .winter-cover > img { animation: none; }
+  .cover-picker [role="group"] button:hover img { transform:none; }
+}

@@ -3,7 +3,7 @@ import type OpenSeadragon from 'openseadragon'
 import catalogData from './deepzoom-catalog.json'
 import './full-resolution.css'
 
-type ImageInfo = {width:number;height:number;tileSize:number;overlap:number;maxLevel:number}
+type ImageInfo = {width:number;height:number;tileSize:number;overlap:number;maxLevel:number;local?:string}
 const catalog = catalogData as {edition:string;tileBase:string;views:Record<string,ImageInfo>}
 export const hasFullResolution = (id:string) => Boolean(catalog.views[id])
 
@@ -19,9 +19,11 @@ export function FullResolutionViewer({viewId,title,preview,focused,onFocus,onExi
   import('openseadragon').then(({default:OSD})=>{
    if(!alive||!surface.current)return
    factory.current=OSD
-   const source=new OSD.TileSource({width:info.width,height:info.height,tileSize:info.tileSize,tileOverlap:info.overlap,minLevel:0,maxLevel:info.maxLevel})
+   const source=new OSD.TileSource({width:info.width,height:info.height,tileSize:info.tileSize,tileOverlap:info.overlap,minLevel:info.local ? 10 : 0,maxLevel:info.maxLevel})
    const base=import.meta.env.DEV?`/tiles/${catalog.edition}`:catalog.tileBase
-   source.getTileUrl=(level:number,x:number,y:number)=>`${base}/${viewId}/${level}/${x}_${y}.jpg`
+   source.getTileUrl=(level:number,x:number,y:number)=>info.local
+     ? `/december/tiles/${info.local}/${level}/${x}_${y}.webp`
+     : `${base}/${viewId}/${level}/${x}_${y}.jpg`
    instance=OSD({element:surface.current,tileSources:[source],drawer:'canvas',showNavigationControl:false,showNavigator:true,navigatorPosition:'BOTTOM_RIGHT',navigatorWidth:128,navigatorHeight:90,navigatorAutoFade:false,navigatorBorderColor:'#516775',navigatorDisplayRegionColor:'#c7dfe6',navigatorBackground:'#05090c',crossOriginPolicy:'Anonymous',ajaxWithCredentials:false,imageLoaderLimit:6,maxImageCacheCount:80,timeout:20000,animationTime:reduced?0:.45,blendTime:reduced?0:.12,minZoomImageRatio:.1,maxZoomPixelRatio:1,visibilityRatio:1,constrainDuringPan:true,keyboardNavEnabled:false,gestureSettingsMouse:{clickToZoom:true,dblClickToZoom:false,scrollToZoom:true},gestureSettingsTouch:{pinchToZoom:true,dragToPan:true,clickToZoom:false,dblClickToZoom:true,flickEnabled:true}})
    viewer.current=instance
    instance.canvas.setAttribute('aria-label',`${title}, full-resolution image. Drag or use arrow keys to move. Plus and minus zoom; zero fits the image; one shows source pixels.`)

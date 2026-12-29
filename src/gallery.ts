@@ -1,3 +1,5 @@
+import december from './december.json' with { type: 'json' }
+
 export type View = { id: string; src: string; thumb: string; rig: string; label: string; date: string; width: number; height: number; hours?: number | null; integrationNote?: string; acquisition?: string | null; legacy?: boolean; astrobin?: string; dateKind?: string }
 export type Photograph = { id: string; title: string; catalog: string; group: string; caption: string; description: string; alt: string; tags: string[]; views: View[] }
 export const groups = [
@@ -38,7 +40,7 @@ export const groups = [
     "cover": "moon"
   }
 ]
-export const photographs: Photograph[] = [
+const archive: Photograph[] = [
   {
     "id": "orion-sword-and-belt",
     "title": "Orion’s Sword and Belt",
@@ -1404,7 +1406,7 @@ export const photographs: Photograph[] = [
     "catalog": "Rho Ophiuchi",
     "group": "reflection",
     "caption": "Blue reflection, golden light, and dark lanes.",
-    "description": "The Rho Ophiuchi cloud complex: colorful reflection clouds, dark lanes and the globular cluster M4.",
+    "description": "Blue light pools around Rho Ophiuchi in the FLT 120 view. Switch to the wider field to find the warm dust and the distant globular cluster M4.",
     "alt": "The Colors of Rho Ophiuchi: Blue reflection, golden light, and dark lanes.",
     "tags": [
       "RhoOph_SQA55"
@@ -1431,7 +1433,7 @@ export const photographs: Photograph[] = [
     "catalog": "IC 1396",
     "group": "emission",
     "caption": "Dark pillars silhouetted against luminous gas.",
-    "description": "The Elephant Trunk in the IC 1396 complex, rendered from hydrogen, oxygen and sulfur in the SHO palette.",
+    "description": "In the wide field, look for the dark trunk reaching into the glow of IC 1396. Compare it with the closer SHO view, which separates sulfur, hydrogen and oxygen by color.",
     "alt": "The Elephant Trunk: Dark pillars silhouetted against luminous gas.",
     "tags": [
       "IC1396_FLT120",
@@ -1861,9 +1863,9 @@ export const photographs: Photograph[] = [
     "title": "Around the Butterfly",
     "catalog": "NGC 6910 · IC 1318",
     "group": "emission",
-    "caption": "An open cluster surrounded by the clouds of Cygnus.",
-    "description": "The Sadr region’s sweeping hydrogen clouds and dark lanes, rendered in a warm gold palette.",
-    "alt": "Around the Butterfly: An open cluster surrounded by the clouds of Cygnus.",
+    "caption": "Dark lanes through the glowing clouds of Cygnus.",
+    "description": "Dark lanes divide the glowing gas around Sadr. Compare the close view of the Butterfly’s bright ridge with the wider field in Cygnus.",
+    "alt": "Dark lanes between glowing ridges of the Butterfly Nebula in Cygnus.",
     "tags": [
       "NGC6910_SQA55"
     ],
@@ -2332,7 +2334,7 @@ export const photographs: Photograph[] = [
     "catalog": "Sh2-155 · NY Cephei",
     "group": "emission",
     "caption": "Red emission and blue reflection clouds threaded by dark dust.",
-    "description": "Red emission, blue reflection, and opaque dust meet in the Cave Nebula region of Cepheus. Two fields of view reveal the cloud at different scales.",
+    "description": "Red emission, blue reflection, and opaque dust meet in the Cave Nebula region of Cepheus. Different fields of view reveal the cloud at different scales.",
     "alt": "Red emission and blue reflection clouds threaded by dark dust.",
     "tags": [
       "emission nebula",
@@ -2490,7 +2492,7 @@ export const photographs: Photograph[] = [
   }
 ]
 
-photographs.push({
+archive.push({
   "id": "loch-ness",
   "title": "The Loch Ness Nebula",
   "catalog": "LDN 772",
@@ -2517,3 +2519,17 @@ photographs.push({
     }
   ]
 })
+
+// Preserve the archive order and all existing view IDs, including shared dedications.
+const additions: Record<string, View[]> = december.views
+const subjects: Photograph[] = [
+  ...archive,
+  ...december.subjects.map(photo => ({ ...photo, views: [] })),
+]
+export const photographs: Photograph[] = [
+  ...Object.entries(additions).map(([id, views]) => {
+    const photo = subjects.find(p => p.id === id)!
+    return { ...photo, views: [...views, ...photo.views] }
+  }),
+  ...archive.filter(p => !additions[p.id]),
+]
