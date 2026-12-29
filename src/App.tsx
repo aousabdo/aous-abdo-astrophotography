@@ -517,7 +517,7 @@ function App() {
   const photo = photographMatch ? photographs.find((item) => item.slug === photographMatch[1]) : undefined
 
   if (path === '/') return <Atlas />
-  if (path === '/gallery') return <Atlas />
+  if (path === '/gallery' || /^\/gallery\/[^/]+\/[^/]+$/.test(path)) return <Atlas />
   if (path === '/blog') return <BlogRoute />
   const measure = measures.find(item => item.path.slice(0, -1) === path)
   if (measure) return <BlogRoute measure={measure.id} />

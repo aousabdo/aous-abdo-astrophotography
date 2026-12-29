@@ -46,7 +46,7 @@ const archive: Photograph[] = [
     "title": "Orion’s Sword and Belt",
     "catalog": "M42 · M43 · NGC 1977 · B33 · NGC 2024",
     "group": "emission",
-    "caption": "The Orion Nebula, Horsehead and Flame in one 4.5° field.",
+    "caption": "The Orion Nebula, Horsehead and Flame in one field.",
     "description": "The wide field traces Orion’s Sword and Belt, from the Running Man and Orion Nebula at upper right to the Horsehead and Flame at lower left. From the Askar SQA85 Orion field, with natural colour, HOO and SHO finishes. Select any finish to compare the broadband-led version with the narrowband palettes.",
     "alt": "The wide field traces Orion’s Sword and Belt, from the Running Man and Orion Nebula at upper right to the Horsehead and Flame at lower left.",
     "tags": [
@@ -219,7 +219,7 @@ const archive: Photograph[] = [
     "catalog": "IC 434 · NGC 2024",
     "group": "emission",
     "caption": "Silhouette, flame, and the blue light between.",
-    "description": "A three-panel broadband mosaic of the Horsehead, Flame and NGC 2023, finished with Aous’s own color edit.",
+    "description": "Look for the Horsehead in silhouette, the branching lanes of the Flame, and the blue glow of NGC 2023. Compare the C11 field with the three-panel Origin mosaic.",
     "alt": "The Horsehead & Flame: Silhouette, flame, and the blue light between.",
     "tags": [
       "IC434_NGC2024_Origin678C",
@@ -274,7 +274,7 @@ const archive: Photograph[] = [
     "catalog": "M31",
     "group": "galaxies",
     "caption": "Dust lanes across our great galactic neighbor.",
-    "description": "A two-telescope portrait of Andromeda, joining the SQA55’s broad halo with FLT120 detail.",
+    "description": "Trace the dust lanes across the disk of Andromeda. Compare the C11 HyperStar view with the two-telescope portrait combining SQA55 and FLT 120 data.",
     "alt": "The Andromeda Galaxy: Dust lanes across our great galactic neighbor.",
     "tags": [
       "M31_SQA55_FLT120",
@@ -848,8 +848,8 @@ const archive: Photograph[] = [
     "catalog": "LDN 1235",
     "group": "dark-dust",
     "caption": "A vast shape drawn in interstellar dust.",
-    "description": "The Shark Nebula, LDN 1235, with the blue reflection nebulae vdB 149 and vdB 150.",
-    "alt": "The Shark Nebula: A vast shape drawn in interstellar dust.",
+    "description": "Follow the dark notch in the Shark’s head to the two blue patches of reflected starlight, vdB 149 and vdB 150. Far beyond the dust, a small spiral galaxy peeks through.",
+    "alt": "A shark-shaped bank of ochre dust with two patches of blue starlight in a field of stars.",
     "tags": [
       "LDN1235_C11HyperStar",
       "LDN1235_SQA55",
@@ -861,7 +861,7 @@ const archive: Photograph[] = [
         "src": "/gallery/92f6b04076.jpg",
         "thumb": "/gallery/92f6b04076-900.jpg",
         "rig": "Celestron C11 HyperStar",
-        "label": "Dust portrait · ASG color",
+        "label": "North up · ASG color",
         "date": "2026-11-05",
         "hours": 14.5,
         "acquisition": "2026-10-05, 10-06 and 11-02; nebula 174 × 300 s, stars 162 × 300 s",
@@ -2080,7 +2080,7 @@ const archive: Photograph[] = [
     "catalog": "M82",
     "group": "galaxies",
     "caption": "An elongated galaxy with a bright, mottled central region.",
-    "description": "The Cigar Galaxy’s long, bright body is textured with dark lanes. This is a closer view of M82 from the wider M81 field.",
+    "description": "The Cigar Galaxy’s long, bright body is textured with dark lanes. Look for the slight tilt of the galaxy and the dark breaks in its central light.",
     "alt": "An elongated galaxy with a bright, mottled central region.",
     "tags": [
       "galaxy",
@@ -2520,7 +2520,8 @@ archive.push({
   ]
 })
 
-// Preserve the archive order and all existing view IDs, including shared dedications.
+// Keep existing IDs stable for shared links and dedications. The C11 is the
+// signature Shark view; the newer Origin field belongs alongside it.
 const additions: Record<string, View[]> = december.views
 const subjects: Photograph[] = [
   ...archive,
@@ -2529,7 +2530,9 @@ const subjects: Photograph[] = [
 export const photographs: Photograph[] = [
   ...Object.entries(additions).map(([id, views]) => {
     const photo = subjects.find(p => p.id === id)!
-    return { ...photo, views: [...views, ...photo.views] }
+    const combined = [...views, ...photo.views]
+    if (id === 'shark') combined.sort((a, b) => Number(b.id === '92f6b04076') - Number(a.id === '92f6b04076'))
+    return { ...photo, views: combined }
   }),
   ...archive.filter(p => !additions[p.id]),
 ]

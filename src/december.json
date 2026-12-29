@@ -88,9 +88,266 @@
         "M65",
         "M66"
       ]
+    },
+    {
+      "id": "cone",
+      "title": "The Cone Nebula",
+      "catalog": "NGC 2264",
+      "group": "emission",
+      "caption": "A dark point pressed into a field of young stars.",
+      "description": "A dark cone rises into faint red light beneath the blue glow of the Christmas Tree Cluster. Follow the ragged edge of the cloud toward the stars.",
+      "alt": "A dark cone rises into faint red light beneath the blue glow of the Christmas Tree Cluster.",
+      "tags": [
+        "Christmas Tree Cluster · Fox Fur"
+      ]
+    },
+    {
+      "id": "ring",
+      "title": "The Ring Nebula",
+      "catalog": "M57",
+      "group": "emission",
+      "caption": "A small oval of light in Lyra.",
+      "description": "A blue-green oval with a bright coral rim floats in a dark star field. Switch to the full frame to see how little sky the Ring occupies.",
+      "alt": "A blue-green oval with a bright coral rim floats in a dark star field.",
+      "tags": [
+        "NGC 6720"
+      ]
+    },
+    {
+      "id": "ghost-jupiter",
+      "title": "The Ghost of Jupiter",
+      "catalog": "NGC 3242",
+      "group": "emission",
+      "caption": "An oval tucked inside another oval.",
+      "description": "A small, bright turquoise shell sits inside a softer green halo. The view at camera scale puts the tiny size of the nebula in perspective.",
+      "alt": "A small, bright turquoise shell sits inside a softer green halo.",
+      "tags": [
+        "Caldwell 59"
+      ]
+    },
+    {
+      "id": "ngc5068",
+      "title": "NGC 5068",
+      "catalog": "NGC 5068",
+      "group": "galaxies",
+      "caption": "A faint spiral with a bright central bar.",
+      "description": "A pale central streak runs through an almost round patch of starlight. Small bright knots break up the faint outline of its arms.",
+      "alt": "A pale central streak runs through an almost round patch of starlight.",
+      "tags": []
+    },
+    {
+      "id": "m106",
+      "title": "Messier 106",
+      "catalog": "M106",
+      "group": "galaxies",
+      "caption": "A luminous core and a long, tilted disk.",
+      "description": "A narrow golden oval crosses a much fainter outer disk. Look for the subtle change of direction where the spiral arms curl away from the center.",
+      "alt": "A narrow golden oval crosses a much fainter outer disk.",
+      "tags": [
+        "NGC 4258"
+      ]
+    },
+    {
+      "id": "whale",
+      "title": "The Whale Galaxy",
+      "catalog": "NGC 4631",
+      "group": "galaxies",
+      "caption": "A lopsided disk and a little companion.",
+      "description": "The Whale stretches nearly the width of this crop. A smaller smudge floats just above its mottled edge, close to the bright center.",
+      "alt": "The Whale stretches nearly the width of this crop.",
+      "tags": [
+        "NGC 4627"
+      ]
+    },
+    {
+      "id": "crab",
+      "title": "The Crab Nebula",
+      "catalog": "M1",
+      "group": "emission",
+      "caption": "A web of filaments left by a stellar explosion.",
+      "description": "Fine red threads cross the pale glow of the Crab. Switch from this close-up to the full C11 frame to find the remnant among the stars of Taurus.",
+      "alt": "Fine red threads cross the pale glow of the Crab.",
+      "tags": [
+        "NGC 1952"
+      ]
+    },
+    {
+      "id": "m87",
+      "title": "Virgo A",
+      "catalog": "M87",
+      "group": "galaxies",
+      "caption": "A bright nucleus inside a soft halo.",
+      "description": "A brilliant point sits inside the smooth oval glow of M87. Look past the halo for smaller, more elongated galaxies in the same field.",
+      "alt": "A brilliant point sits inside the smooth oval glow of M87.",
+      "tags": [
+        "NGC 4486"
+      ]
+    },
+    {
+      "id": "taurus",
+      "title": "The Taurus Dark Clouds",
+      "catalog": "Heiles Cloud 2",
+      "group": "dark-dust",
+      "caption": "A blue glint at the edge of a dark fold.",
+      "description": "A tall column of brown and black dust splits a field of stars. Near the top, a patch of blue catches the edge of the cloud.",
+      "alt": "A tall column of brown and black dust splits a field of stars.",
+      "tags": [
+        "B22 · LDN 1527"
+      ]
+    },
+    {
+      "id": "ngc7822",
+      "title": "The Clouds of Cepheus",
+      "catalog": "NGC 7822",
+      "group": "emission",
+      "caption": "A faint red arc over a field of stars.",
+      "description": "A long, dim band of red gas arches over a dark central opening. Look along the lower rim for smaller ripples in the light.",
+      "alt": "A long, dim band of red gas arches over a dark central opening.",
+      "tags": []
+    },
+    {
+      "id": "ngc2403",
+      "title": "The Spiral in Camelopardalis",
+      "catalog": "NGC 2403",
+      "group": "galaxies",
+      "caption": "A blue spiral behind a screen of stars.",
+      "description": "A bright oval of starlight gives way to broad, patchy blue arms. Sharp points of light dot the entire field, even across the face of the galaxy.",
+      "alt": "A bright oval of starlight gives way to broad, patchy blue arms.",
+      "tags": []
+    },
+    {
+      "id": "comet-r3",
+      "title": "Comet C/2025 R3",
+      "catalog": "C/2025 R3",
+      "group": "solar-system",
+      "caption": "Less than three minutes of light before dawn.",
+      "description": "A turquoise glow around the comet’s head gives way to a faint tail stretching up and to the right. The Origin collected these frames on April 18.",
+      "alt": "A turquoise glow around the comet’s head gives way to a faint tail stretching up and to the right.",
+      "tags": [
+        "PanSTARRS"
+      ]
+    },
+    {
+      "id": "m83",
+      "title": "The Southern Pinwheel",
+      "catalog": "M83",
+      "group": "galaxies",
+      "caption": "A bright bar between two curling arms.",
+      "description": "A golden line passes through the center of the galaxy. The blue-white spiral arms start near the ends of that bar and wind around the disk.",
+      "alt": "A golden line passes through the center of the galaxy.",
+      "tags": [
+        "NGC 5236"
+      ]
+    },
+    {
+      "id": "ic1283",
+      "title": "Red and Blue in Sagittarius",
+      "catalog": "IC 1283 · IC 1284",
+      "group": "emission",
+      "caption": "Glowing hydrogen beside two patches of reflected light.",
+      "description": "A red cloud sits in a rich field of stars. Two small blue reflection nebulae, NGC 6589 and NGC 6590, stand just off the rim.",
+      "alt": "A red cloud sits in a rich field of stars.",
+      "tags": [
+        "NGC 6589 · NGC 6590"
+      ]
     }
   ],
   "views": {
+    "shark": [
+      {
+        "id": "dec26-shark-origin",
+        "label": "The Shark · Origin field",
+        "rig": "Celestron Origin",
+        "hours": 2.32,
+        "acquisition": "139 exposures without a filter.",
+        "date": "2026-12-20",
+        "width": 3764,
+        "height": 2052,
+        "src": "/december/frames/shark-origin.jpg",
+        "thumb": "/december/frames/shark-origin-900.jpg"
+      }
+    ],
+    "rosette": [
+      {
+        "id": "dec26-rosette-flt",
+        "label": "The Rosette in broadband",
+        "rig": "William Optics FLT 120",
+        "hours": 3.08,
+        "acquisition": "37 × 300 s without a filter, December 19.",
+        "date": "2026-12-22",
+        "width": 8016,
+        "height": 5168,
+        "src": "/december/frames/rosette-flt.jpg",
+        "thumb": "/december/frames/rosette-flt-900.jpg",
+        "astrobin": "https://app.astrobin.com/i/fhgrcb"
+      }
+    ],
+    "m51": [
+      {
+        "id": "dec26-whirlpool",
+        "label": "The spiral and its companion",
+        "rig": "Celestron Origin",
+        "hours": 6.72,
+        "acquisition": "May 8, Aug 18 and Dec 25, 2026 · 403 × 60 s",
+        "date": "2026-12-28",
+        "width": 1800,
+        "height": 1300,
+        "src": "/december/frames/whirlpool.jpg",
+        "thumb": "/december/frames/whirlpool-900.jpg"
+      },
+      {
+        "id": "dec26-whirlpool-field",
+        "label": "Full field",
+        "rig": "Celestron Origin",
+        "hours": 6.72,
+        "acquisition": "May 8, Aug 18 and Dec 25, 2026 · 403 × 60 s",
+        "date": "2026-12-28",
+        "width": 3732,
+        "height": 2076,
+        "src": "/december/frames/whirlpool-field.jpg",
+        "thumb": "/december/frames/whirlpool-field-900.jpg"
+      },
+      {
+        "id": "dec26-whirlpool-flt",
+        "label": "Tidal plume · detail",
+        "rig": "William Optics FLT 120",
+        "hours": 5.25,
+        "acquisition": "Dec 18–19, 2026 · 63 × 300 s · unfiltered",
+        "date": "2026-12-21",
+        "width": 1244,
+        "height": 1658,
+        "src": "/december/frames/whirlpool-flt.jpg",
+        "thumb": "/december/frames/whirlpool-flt-900.jpg",
+        "astrobin": "https://app.astrobin.com/i/gycyio"
+      }
+    ],
+    "orion-sword-and-belt": [
+      {
+        "id": "dec26-orion-sqa85",
+        "label": "Seven nights · natural color",
+        "rig": "Askar SQA85",
+        "hours": 28.7,
+        "acquisition": "411 monochrome exposures over seven nights with the SQA85. The bright core of M42 includes shorter FLT 120 data not counted in this time.",
+        "date": "2026-12-23",
+        "width": 8592,
+        "height": 6224,
+        "src": "/december/frames/orion-sqa85.jpg",
+        "thumb": "/december/frames/orion-sqa85-900.jpg"
+      },
+      {
+        "id": "dec26-orion-sqa55",
+        "label": "Five nights in broadband",
+        "rig": "Askar SQA55",
+        "hours": 19.73,
+        "acquisition": "495 exposures over five nights in November and December, without a filter.",
+        "date": "2026-12-23",
+        "width": 6208,
+        "height": 4016,
+        "src": "/december/frames/orion-sqa55.jpg",
+        "thumb": "/december/frames/orion-sqa55-900.jpg",
+        "astrobin": "https://app.astrobin.com/i/d4ifzq"
+      }
+    ],
     "heart-soul": [
       {
         "id": "dec26-heart-soul",
@@ -103,6 +360,34 @@
         "height": 10016,
         "src": "/december/frames/heart-soul.jpg",
         "thumb": "/december/frames/heart-soul-900.jpg"
+      }
+    ],
+    "horsehead": [
+      {
+        "id": "dec26-horsehead-c11",
+        "label": "Broadband · C11 HyperStar",
+        "rig": "Celestron C11 HyperStar",
+        "hours": 1,
+        "acquisition": "30 × 120 s without a filter, December 16–17.",
+        "date": "2026-12-19",
+        "width": 3096,
+        "height": 2072,
+        "src": "/december/frames/horsehead-c11.jpg",
+        "thumb": "/december/frames/horsehead-c11-900.jpg"
+      }
+    ],
+    "witch-head": [
+      {
+        "id": "dec26-witch",
+        "label": "Broadband dust",
+        "rig": "Askar SQA55",
+        "hours": 2.1,
+        "acquisition": "51 exposures · unfiltered",
+        "date": "2026-12-28",
+        "width": 5922,
+        "height": 4000,
+        "src": "/december/frames/witch.jpg",
+        "thumb": "/december/frames/witch-900.jpg"
       }
     ],
     "thors-helmet": [
@@ -145,57 +430,85 @@
         "thumb": "/december/frames/helmet-origin-900.jpg"
       }
     ],
-    "m51": [
+    "triangulum": [
       {
-        "id": "dec26-whirlpool",
-        "label": "The spiral and its companion",
-        "rig": "Celestron Origin",
-        "hours": 6.72,
-        "acquisition": "May 8, Aug 18 and Dec 25, 2026 · 403 × 60 s",
-        "date": "2026-12-28",
-        "width": 1800,
-        "height": 1300,
-        "src": "/december/frames/whirlpool.jpg",
-        "thumb": "/december/frames/whirlpool-900.jpg"
-      },
-      {
-        "id": "dec26-whirlpool-field",
-        "label": "Full field",
-        "rig": "Celestron Origin",
-        "hours": 6.72,
-        "acquisition": "May 8, Aug 18 and Dec 25, 2026 · 403 × 60 s",
-        "date": "2026-12-28",
-        "width": 3732,
-        "height": 2076,
-        "src": "/december/frames/whirlpool-field.jpg",
-        "thumb": "/december/frames/whirlpool-field-900.jpg"
-      },
-      {
-        "id": "dec26-whirlpool-flt",
-        "label": "Tidal plume · detail",
+        "id": "dec26-triangulum",
+        "label": "Broadband and emission lines",
         "rig": "William Optics FLT 120",
-        "hours": 5.25,
-        "acquisition": "Dec 18–19, 2026 · 63 × 300 s · unfiltered",
+        "hours": 9.42,
+        "acquisition": "7 h 15 min of broadband and 2 h 10 min through the L-Ultimate filter.",
+        "date": "2026-12-22",
+        "width": 7359,
+        "height": 5168,
+        "src": "/december/frames/triangulum.jpg",
+        "thumb": "/december/frames/triangulum-900.jpg",
+        "astrobin": "https://app.astrobin.com/i/ko3dyp"
+      },
+      {
+        "id": "dec26-triangulum-core",
+        "label": "Spiral arms · close-up",
+        "rig": "William Optics FLT 120",
+        "hours": 9.42,
+        "acquisition": "7 h 15 min of broadband and 2 h 10 min through the L-Ultimate filter.",
+        "date": "2026-12-22",
+        "width": 4000,
+        "height": 3000,
+        "src": "/december/frames/triangulum-core.jpg",
+        "thumb": "/december/frames/triangulum-core-900.jpg",
+        "astrobin": "https://app.astrobin.com/i/ko3dyp"
+      },
+      {
+        "id": "dec26-m33-narrow",
+        "label": "Triangulum in Hα and O III",
+        "rig": "William Optics FLT 120",
+        "hours": 2.17,
+        "acquisition": "L-Ultimate filter. Look for the bright knots along the galaxy’s arms.",
         "date": "2026-12-21",
-        "width": 1244,
-        "height": 1658,
-        "src": "/december/frames/whirlpool-flt.jpg",
-        "thumb": "/december/frames/whirlpool-flt-900.jpg",
-        "astrobin": "https://app.astrobin.com/i/gycyio"
+        "width": 7184,
+        "height": 5134,
+        "src": "/december/frames/m33-narrow.jpg",
+        "thumb": "/december/frames/m33-narrow-900.jpg",
+        "astrobin": "https://app.astrobin.com/i/ko3dyp"
       }
     ],
-    "witch-head": [
+    "crab": [
       {
-        "id": "dec26-witch",
-        "label": "Broadband dust",
-        "rig": "Askar SQA55",
-        "hours": 2.1,
-        "acquisition": "51 exposures · unfiltered",
+        "id": "dec26-crab",
+        "label": "Filaments · close-up",
+        "rig": "Celestron C11 EdgeHD · 0.7×",
+        "hours": 2.67,
+        "acquisition": "32 × 300 s without a filter, December 19.",
+        "date": "2026-12-21",
+        "width": 1000,
+        "height": 1000,
+        "src": "/december/frames/crab.jpg",
+        "thumb": "/december/frames/crab-900.jpg"
+      },
+      {
+        "id": "dec26-crab-field",
+        "label": "Full field",
+        "rig": "Celestron C11 EdgeHD · 0.7×",
+        "hours": 2.67,
+        "acquisition": "32 × 300 s without a filter, December 19.",
+        "date": "2026-12-21",
+        "width": 1976,
+        "height": 2988,
+        "src": "/december/frames/crab-field.jpg",
+        "thumb": "/december/frames/crab-field-900.jpg"
+      }
+    ],
+    "rho-ophiuchi": [
+      {
+        "id": "dec26-rho",
+        "label": "IC 4603 and IC 4604",
+        "rig": "William Optics FLT 120",
+        "hours": 2.08,
+        "acquisition": "Sep 6, 7 and 9, 2026 · 25 × 300 s · unfiltered",
         "date": "2026-12-28",
-        "width": 5922,
-        "height": 4000,
-        "src": "/december/frames/witch.jpg",
-        "thumb": "/december/frames/witch-900.jpg"
+        "width": 7886,
+        "height": 5249,
+        "src": "/december/frames/rho.jpg",
+        "thumb": "/december/frames/rho-900.jpg"
       }
     ],
     "flaming-star": [
@@ -237,6 +550,126 @@
         "height": 5254,
         "src": "/december/frames/m81-wide.jpg",
         "thumb": "/december/frames/m81-wide-900.jpg"
+      },
+      {
+        "id": "dec26-bodes-ha",
+        "label": "The group in Hα and broadband",
+        "rig": "Celestron C11 HyperStar",
+        "hours": 9.32,
+        "acquisition": "127 × 120 s broadband, plus 5 h 5 min of filtered data for the hydrogen emission.",
+        "date": "2026-12-24",
+        "width": 6095,
+        "height": 3960,
+        "src": "/december/frames/bodes-ha.jpg",
+        "thumb": "/december/frames/bodes-ha-900.jpg",
+        "astrobin": "https://app.astrobin.com/i/8fds20"
+      },
+      {
+        "id": "dec26-bodes-dust",
+        "label": "Wide field in visible light",
+        "rig": "Askar SQA55",
+        "hours": 13.1,
+        "acquisition": "262 × 180 s over five nights in December.",
+        "date": "2026-12-23",
+        "width": 4600,
+        "height": 2288,
+        "src": "/december/frames/bodes-dust.jpg",
+        "thumb": "/december/frames/bodes-dust-900.jpg",
+        "astrobin": "https://app.astrobin.com/i/h9gny2"
+      },
+      {
+        "id": "dec26-bodes-pair",
+        "label": "M81 and M82 · portrait",
+        "rig": "William Optics FLT 120",
+        "hours": 22.5,
+        "acquisition": "Broadband image with the ASI4400MC.",
+        "date": "2026-12-19",
+        "width": 2700,
+        "height": 3300,
+        "src": "/december/frames/bodes-pair.jpg",
+        "thumb": "/december/frames/bodes-pair-900.jpg"
+      }
+    ],
+    "veil": [
+      {
+        "id": "dec26-east-veil",
+        "label": "Eastern Veil · NGC 6992",
+        "rig": "Celestron Origin",
+        "hours": 0.87,
+        "acquisition": "52 × 60 s with a Triband filter, April 23.",
+        "date": "2026-12-21",
+        "width": 3816,
+        "height": 2132,
+        "src": "/december/frames/east-veil.jpg",
+        "thumb": "/december/frames/east-veil-900.jpg"
+      },
+      {
+        "id": "dec26-west-veil",
+        "label": "Western Veil · NGC 6960",
+        "rig": "Celestron Origin",
+        "hours": 2.43,
+        "acquisition": "146 × 60 s with a Triband filter, May 28–29.",
+        "date": "2026-12-21",
+        "width": 3800,
+        "height": 2044,
+        "src": "/december/frames/west-veil.jpg",
+        "thumb": "/december/frames/west-veil-900.jpg"
+      }
+    ],
+    "comet-r3": [
+      {
+        "id": "dec26-comet",
+        "label": "Coma and tail · close-up",
+        "rig": "Celestron Origin",
+        "hours": null,
+        "acquisition": "17 × 10 s, April 18. Total exposure: 2 min 50 s.",
+        "date": "2026-12-24",
+        "width": 1640,
+        "height": 920,
+        "src": "/december/frames/comet.jpg",
+        "thumb": "/december/frames/comet-900.jpg"
+      }
+    ],
+    "elephant-trunk": [
+      {
+        "id": "dec26-ic1396",
+        "label": "IC 1396 · wide field",
+        "rig": "Askar SQA55",
+        "hours": 2.05,
+        "acquisition": "41 × 180 s · L-eXtreme",
+        "date": "2026-12-28",
+        "width": 4734,
+        "height": 3960,
+        "src": "/december/frames/ic1396.jpg",
+        "thumb": "/december/frames/ic1396-900.jpg"
+      }
+    ],
+    "andromeda": [
+      {
+        "id": "dec26-andromeda",
+        "label": "The disk and its companions",
+        "rig": "Celestron C11 HyperStar",
+        "hours": 3,
+        "acquisition": "Three hours of broadband light without a filter.",
+        "date": "2026-12-13",
+        "width": 6176,
+        "height": 4128,
+        "src": "/december/frames/andromeda.jpg",
+        "thumb": "/december/frames/andromeda-900.jpg"
+      }
+    ],
+    "ngc1333": [
+      {
+        "id": "dec26-perseus",
+        "label": "Perseus dust field",
+        "rig": "William Optics FLT 120",
+        "hours": 1.92,
+        "acquisition": "23 × 300 s without a filter, December 10–11.",
+        "date": "2026-12-14",
+        "width": 8080,
+        "height": 5360,
+        "src": "/december/frames/perseus.jpg",
+        "thumb": "/december/frames/perseus-900.jpg"
       }
     ],
     "sculptor": [
@@ -293,6 +726,20 @@
         "astrobin": "https://app.astrobin.com/i/i2299l"
       }
     ],
+    "cygnus": [
+      {
+        "id": "dec26-butterfly",
+        "label": "IC 1318 · beside Sadr",
+        "rig": "William Optics FLT 120",
+        "hours": 3.92,
+        "acquisition": "Sep 2–3, 2026 · 47 × 300 s · L-Ultimate",
+        "date": "2026-12-28",
+        "width": 7890,
+        "height": 4988,
+        "src": "/december/frames/butterfly.jpg",
+        "thumb": "/december/frames/butterfly-900.jpg"
+      }
+    ],
     "owl-and-m108": [
       {
         "id": "dec26-owl",
@@ -321,46 +768,44 @@
         "astrobin": "https://app.astrobin.com/i/hpzn6r"
       }
     ],
-    "rho-ophiuchi": [
+    "ic1283": [
       {
-        "id": "dec26-rho",
-        "label": "IC 4603 and IC 4604",
-        "rig": "William Optics FLT 120",
-        "hours": 2.08,
-        "acquisition": "Sep 6, 7 and 9, 2026 · 25 × 300 s · unfiltered",
-        "date": "2026-12-28",
-        "width": 7886,
-        "height": 5249,
-        "src": "/december/frames/rho.jpg",
-        "thumb": "/december/frames/rho-900.jpg"
+        "id": "dec26-ic1283",
+        "label": "Hydrogen and reflected light",
+        "rig": "Celestron Origin",
+        "hours": 0.85,
+        "acquisition": "51 × 60 s with a Triband filter, May 8.",
+        "date": "2026-12-22",
+        "width": 3824,
+        "height": 2132,
+        "src": "/december/frames/ic1283.jpg",
+        "thumb": "/december/frames/ic1283-900.jpg"
       }
     ],
-    "elephant-trunk": [
+    "ring": [
       {
-        "id": "dec26-ic1396",
-        "label": "IC 1396 · wide field",
-        "rig": "Askar SQA55",
-        "hours": 2.05,
-        "acquisition": "41 × 180 s · L-eXtreme",
-        "date": "2026-12-28",
-        "width": 4734,
-        "height": 3960,
-        "src": "/december/frames/ic1396.jpg",
-        "thumb": "/december/frames/ic1396-900.jpg"
-      }
-    ],
-    "cave": [
+        "id": "dec26-ring",
+        "label": "The ring · 6× enlargement",
+        "rig": "Celestron Origin",
+        "hours": 0.27,
+        "acquisition": "32 × 30 s, May 12. The enlarged crop shows the shape of the shell, not additional resolution.",
+        "date": "2026-12-23",
+        "width": 1248,
+        "height": 1056,
+        "src": "/december/frames/ring.jpg",
+        "thumb": "/december/frames/ring-900.jpg"
+      },
       {
-        "id": "dec26-cave",
-        "label": "NY Cephei field",
-        "rig": "Askar SQA55",
-        "hours": 2.83,
-        "acquisition": "Sep 6–7, 2026 · 34 × 300 s · unfiltered",
-        "date": "2026-12-28",
-        "width": 5896,
-        "height": 4032,
-        "src": "/december/frames/cave.jpg",
-        "thumb": "/december/frames/cave-900.jpg"
+        "id": "dec26-ring-field",
+        "label": "Full field",
+        "rig": "Celestron Origin",
+        "hours": 0.27,
+        "acquisition": "32 × 30 s, May 12.",
+        "date": "2026-12-23",
+        "width": 3362,
+        "height": 1892,
+        "src": "/december/frames/ring-field.jpg",
+        "thumb": "/december/frames/ring-field-900.jpg"
       }
     ],
     "ngc891": [
@@ -389,18 +834,266 @@
         "thumb": "/december/frames/ngc891-field-900.jpg"
       }
     ],
-    "cygnus": [
+    "taurus": [
       {
-        "id": "dec26-butterfly",
-        "label": "IC 1318 · beside Sadr",
-        "rig": "William Optics FLT 120",
-        "hours": 3.92,
-        "acquisition": "Sep 2–3, 2026 · 47 × 300 s · L-Ultimate",
+        "id": "dec26-taurus",
+        "label": "The Taurus dust clouds",
+        "rig": "Celestron C11 HyperStar",
+        "hours": 9.77,
+        "acquisition": "293 × 120 s over December 10 and 11.",
+        "date": "2026-12-13",
+        "width": 3336,
+        "height": 4008,
+        "src": "/december/frames/taurus.jpg",
+        "thumb": "/december/frames/taurus-900.jpg"
+      }
+    ],
+    "m78": [
+      {
+        "id": "dec26-m78",
+        "label": "M78 and NGC 2071",
+        "rig": "Celestron Origin",
+        "hours": 2.43,
+        "acquisition": "194 × 45 s across January 28 and February 5.",
+        "date": "2026-12-22",
+        "width": 2978,
+        "height": 1959,
+        "src": "/december/frames/m78.jpg",
+        "thumb": "/december/frames/m78-900.jpg"
+      }
+    ],
+    "m83": [
+      {
+        "id": "dec26-m83",
+        "label": "Bar and spiral arms",
+        "rig": "Celestron Origin",
+        "hours": 0.92,
+        "acquisition": "55 × 60 s with a Triband filter, May 16.",
+        "date": "2026-12-22",
+        "width": 1201,
+        "height": 901,
+        "src": "/december/frames/m83.jpg",
+        "thumb": "/december/frames/m83-900.jpg"
+      }
+    ],
+    "cave": [
+      {
+        "id": "dec26-cave",
+        "label": "NY Cephei field",
+        "rig": "Askar SQA55",
+        "hours": 2.83,
+        "acquisition": "Sep 6–7, 2026 · 34 × 300 s · unfiltered",
         "date": "2026-12-28",
-        "width": 7890,
-        "height": 4988,
-        "src": "/december/frames/butterfly.jpg",
-        "thumb": "/december/frames/butterfly-900.jpg"
+        "width": 5896,
+        "height": 4032,
+        "src": "/december/frames/cave.jpg",
+        "thumb": "/december/frames/cave-900.jpg"
+      }
+    ],
+    "orion-nebula-running-man-sqa85": [
+      {
+        "id": "dec26-orion-nebula-running-man",
+        "label": "Seven nights · natural color",
+        "rig": "Askar SQA85",
+        "hours": 28.7,
+        "acquisition": "411 monochrome exposures over seven nights with the SQA85. The bright core of M42 includes shorter FLT 120 data not counted in this time.",
+        "date": "2026-12-23",
+        "width": 3093,
+        "height": 2800,
+        "src": "/december/frames/orion-nebula-running-man.jpg",
+        "thumb": "/december/frames/orion-nebula-running-man-900.jpg"
+      }
+    ],
+    "m106": [
+      {
+        "id": "dec26-m106",
+        "label": "Spiral disk · close-up",
+        "rig": "Celestron Origin",
+        "hours": 0.35,
+        "acquisition": "21 × 60 s with a Triband filter, May 30.",
+        "date": "2026-12-22",
+        "width": 1501,
+        "height": 1201,
+        "src": "/december/frames/m106.jpg",
+        "thumb": "/december/frames/m106-900.jpg"
+      }
+    ],
+    "sombrero": [
+      {
+        "id": "dec26-sombrero",
+        "label": "Dust lane · close-up",
+        "rig": "Celestron Origin",
+        "hours": 0.56,
+        "acquisition": "203 × 10 s without a filter, January 21.",
+        "date": "2026-12-23",
+        "width": 901,
+        "height": 601,
+        "src": "/december/frames/sombrero.jpg",
+        "thumb": "/december/frames/sombrero-900.jpg"
+      },
+      {
+        "id": "dec26-sombrero-field",
+        "label": "Full field",
+        "rig": "Celestron Origin",
+        "hours": 0.56,
+        "acquisition": "203 × 10 s without a filter, January 21.",
+        "date": "2026-12-23",
+        "width": 2208,
+        "height": 1472,
+        "src": "/december/frames/sombrero-field.jpg",
+        "thumb": "/december/frames/sombrero-field-900.jpg"
+      }
+    ],
+    "cone": [
+      {
+        "id": "dec26-cone-tree",
+        "label": "The Cone and Christmas Tree",
+        "rig": "Celestron Origin",
+        "hours": 6.4,
+        "acquisition": "Two-panel mosaic. The second panel includes an additional night.",
+        "date": "2026-12-19",
+        "width": 3632,
+        "height": 3848,
+        "src": "/december/frames/cone-tree.jpg",
+        "thumb": "/december/frames/cone-tree-900.jpg"
+      }
+    ],
+    "ghost-jupiter": [
+      {
+        "id": "dec26-ghost-jupiter",
+        "label": "Inner shells · 6× enlargement",
+        "rig": "Celestron Origin",
+        "hours": null,
+        "acquisition": "33 × 30 s for the field and outer glow, 150 × 1 s for the inner nebula.",
+        "date": "2026-12-23",
+        "width": 1300,
+        "height": 1260,
+        "src": "/december/frames/ghost-jupiter.jpg",
+        "thumb": "/december/frames/ghost-jupiter-900.jpg"
+      },
+      {
+        "id": "dec26-jupiter-field",
+        "label": "Full field",
+        "rig": "Celestron Origin",
+        "hours": null,
+        "acquisition": "33 × 30 s for the field and outer glow, 150 × 1 s for the inner nebula.",
+        "date": "2026-12-23",
+        "width": 3824,
+        "height": 2160,
+        "src": "/december/frames/jupiter-field.jpg",
+        "thumb": "/december/frames/jupiter-field-900.jpg"
+      }
+    ],
+    "whale": [
+      {
+        "id": "dec26-whale",
+        "label": "The Whale and companion",
+        "rig": "Celestron Origin",
+        "hours": 1.18,
+        "acquisition": "71 × 60 s, April 14.",
+        "date": "2026-12-22",
+        "width": 1201,
+        "height": 901,
+        "src": "/december/frames/whale.jpg",
+        "thumb": "/december/frames/whale-900.jpg"
+      }
+    ],
+    "m64": [
+      {
+        "id": "dec26-m64",
+        "label": "Dust lane · close-up",
+        "rig": "Celestron Origin",
+        "hours": 1.02,
+        "acquisition": "61 × 60 s, June 23.",
+        "date": "2026-12-22",
+        "width": 1800,
+        "height": 1200,
+        "src": "/december/frames/m64.jpg",
+        "thumb": "/december/frames/m64-900.jpg"
+      }
+    ],
+    "orion-horsehead-sqa85": [
+      {
+        "id": "dec26-orion-horsehead",
+        "label": "Seven nights · natural color",
+        "rig": "Askar SQA85",
+        "hours": 28.7,
+        "acquisition": "411 monochrome exposures over seven nights with the SQA85. The bright core of M42 includes shorter FLT 120 data not counted in this time.",
+        "date": "2026-12-23",
+        "width": 1600,
+        "height": 1200,
+        "src": "/december/frames/orion-horsehead.jpg",
+        "thumb": "/december/frames/orion-horsehead-900.jpg"
+      }
+    ],
+    "ic4756": [
+      {
+        "id": "dec26-ic4756",
+        "label": "Cluster portrait · north up",
+        "rig": "Celestron Origin",
+        "hours": 0.7,
+        "acquisition": "Jun 2, 2026 · 42 × 60 s · Antlia Triband",
+        "date": "2026-12-28",
+        "width": 2300,
+        "height": 1600,
+        "src": "/december/frames/ic4756.jpg",
+        "thumb": "/december/frames/ic4756-900.jpg"
+      }
+    ],
+    "ngc2403": [
+      {
+        "id": "dec26-ngc2403",
+        "label": "Spiral arms · close-up",
+        "rig": "Celestron Origin",
+        "hours": 18.18,
+        "acquisition": "1,091 × 60 s across three nights in November and December.",
+        "date": "2026-12-13",
+        "width": 1800,
+        "height": 1300,
+        "src": "/december/frames/ngc2403.jpg",
+        "thumb": "/december/frames/ngc2403-900.jpg"
+      }
+    ],
+    "m82": [
+      {
+        "id": "dec26-m82",
+        "label": "M82 in broadband",
+        "rig": "Celestron Origin",
+        "hours": 1.45,
+        "acquisition": "87 frames without a filter.",
+        "date": "2026-12-21",
+        "width": 3820,
+        "height": 2128,
+        "src": "/december/frames/m82.jpg",
+        "thumb": "/december/frames/m82-900.jpg"
+      }
+    ],
+    "ngc5068": [
+      {
+        "id": "dec26-ngc5068",
+        "label": "Face-on spiral · close-up",
+        "rig": "Celestron Origin",
+        "hours": 0.63,
+        "acquisition": "38 × 60 s, May 12.",
+        "date": "2026-12-22",
+        "width": 1201,
+        "height": 901,
+        "src": "/december/frames/ngc5068.jpg",
+        "thumb": "/december/frames/ngc5068-900.jpg"
+      }
+    ],
+    "orion-flame-sqa85": [
+      {
+        "id": "dec26-orion-flame",
+        "label": "Seven nights · natural color",
+        "rig": "Askar SQA85",
+        "hours": 28.7,
+        "acquisition": "411 monochrome exposures over seven nights with the SQA85. The bright core of M42 includes shorter FLT 120 data not counted in this time.",
+        "date": "2026-12-23",
+        "width": 1200,
+        "height": 1200,
+        "src": "/december/frames/orion-flame.jpg",
+        "thumb": "/december/frames/orion-flame-900.jpg"
       }
     ],
     "leo-pair": [
@@ -417,18 +1110,117 @@
         "thumb": "/december/frames/leo-field-900.jpg"
       }
     ],
-    "ic4756": [
+    "m5": [
       {
-        "id": "dec26-ic4756",
-        "label": "Cluster portrait · north up",
+        "id": "dec26-m5",
+        "label": "Cluster core · close-up",
         "rig": "Celestron Origin",
-        "hours": 0.7,
-        "acquisition": "Jun 2, 2026 · 42 × 60 s · Antlia Triband",
-        "date": "2026-12-28",
-        "width": 2300,
-        "height": 1600,
-        "src": "/december/frames/ic4756.jpg",
-        "thumb": "/december/frames/ic4756-900.jpg"
+        "hours": 0.525,
+        "acquisition": "63 × 30 s with a Triband filter, May 7.",
+        "date": "2026-12-22",
+        "width": 1400,
+        "height": 1050,
+        "src": "/december/frames/m5.jpg",
+        "thumb": "/december/frames/m5-900.jpg"
+      }
+    ],
+    "m87": [
+      {
+        "id": "dec26-m87",
+        "label": "Virgo A · close-up",
+        "rig": "Celestron Origin",
+        "hours": 0.92,
+        "acquisition": "55 × 60 s, April 19.",
+        "date": "2026-12-21",
+        "width": 1800,
+        "height": 1200,
+        "src": "/december/frames/m87.jpg",
+        "thumb": "/december/frames/m87-900.jpg",
+        "astrobin": "https://app.astrobin.com/i/wbn8dt"
+      }
+    ],
+    "ngc7822": [
+      {
+        "id": "dec26-ngc7822",
+        "label": "Nebula in a wide field",
+        "rig": "Celestron Origin",
+        "hours": 1.2,
+        "acquisition": "72 frames with a Triband filter.",
+        "date": "2026-12-20",
+        "width": 3820,
+        "height": 2140,
+        "src": "/december/frames/ngc7822.jpg",
+        "thumb": "/december/frames/ngc7822-900.jpg"
+      }
+    ],
+    "barnards-e": [
+      {
+        "id": "dec26-barnard-e",
+        "label": "North up · revised color",
+        "rig": "Celestron Origin",
+        "hours": 3.35,
+        "acquisition": "201 × 60 s, September 15.",
+        "date": "2026-12-22",
+        "width": 3744,
+        "height": 3784,
+        "src": "/december/frames/barnard-e.jpg",
+        "thumb": "/december/frames/barnard-e-900.jpg"
+      }
+    ],
+    "horsehead-flame-sqa85": [
+      {
+        "id": "dec26-horsehead-flame",
+        "label": "Seven nights · natural color",
+        "rig": "Askar SQA85",
+        "hours": 28.7,
+        "acquisition": "411 monochrome exposures over seven nights with the SQA85. The bright core of M42 includes shorter FLT 120 data not counted in this time.",
+        "date": "2026-12-23",
+        "width": 2627,
+        "height": 1970,
+        "src": "/december/frames/horsehead-flame.jpg",
+        "thumb": "/december/frames/horsehead-flame-900.jpg"
+      }
+    ],
+    "orion-m42-m43-sqa85": [
+      {
+        "id": "dec26-orion-m42-m43",
+        "label": "Seven nights · natural color",
+        "rig": "Askar SQA85",
+        "hours": 28.7,
+        "acquisition": "411 monochrome exposures over seven nights with the SQA85. The bright core of M42 includes shorter FLT 120 data not counted in this time.",
+        "date": "2026-12-23",
+        "width": 2000,
+        "height": 1750,
+        "src": "/december/frames/orion-m42-m43.jpg",
+        "thumb": "/december/frames/orion-m42-m43-900.jpg"
+      }
+    ],
+    "running-man-sqa85": [
+      {
+        "id": "dec26-running-man",
+        "label": "Seven nights · natural color",
+        "rig": "Askar SQA85",
+        "hours": 28.7,
+        "acquisition": "411 monochrome exposures over seven nights with the SQA85. The bright core of M42 includes shorter FLT 120 data not counted in this time.",
+        "date": "2026-12-23",
+        "width": 1160,
+        "height": 870,
+        "src": "/december/frames/running-man.jpg",
+        "thumb": "/december/frames/running-man-900.jpg"
+      }
+    ],
+    "orion-trapezium-sqa85": [
+      {
+        "id": "dec26-orion-trapezium",
+        "label": "Seven nights · natural color",
+        "rig": "Askar SQA85",
+        "hours": 28.7,
+        "acquisition": "411 monochrome exposures over seven nights with the SQA85. The bright core of M42 includes shorter FLT 120 data not counted in this time.",
+        "date": "2026-12-23",
+        "width": 1200,
+        "height": 900,
+        "src": "/december/frames/orion-trapezium.jpg",
+        "thumb": "/december/frames/orion-trapezium-900.jpg"
       }
     ]
   }

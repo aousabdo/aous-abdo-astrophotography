@@ -11,4 +11,4 @@ for(const value of [null,[],{}, {...gift,v:2}, {...gift,to:''},{...gift,to:' '.r
 for(const value of ['', '???', 'a'.repeat(5001),'_w','e30']) assert.equal(decodeDedication(value),null)
 assert.throws(()=>encodeDedication({...gift,to:''}))
 for(const photo of photographs) for(const view of photo.views) assert.deepEqual(decodeDedication(encodeDedication({...gift,photo:photo.id,view:view.id})),{...gift,photo:photo.id,view:view.id})
-console.log('Dedication links preserve Unicode and v1 compatibility; reject malformed/oversized payloads; round-trip all96 image editions.')
+console.log(`Dedication links preserve Unicode and v1 compatibility; reject malformed/oversized payloads; round-trip all ${photographs.flatMap(photo => photo.views).length} image editions.`)

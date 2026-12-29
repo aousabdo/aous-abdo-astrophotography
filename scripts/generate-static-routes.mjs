@@ -1,5 +1,6 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises'
 import path from 'node:path'
+import { photographs as atlas } from '../src/gallery.ts'
 
 const root = new URL('..', import.meta.url).pathname
 const outputRoot = path.join(root, 'dist/client')
@@ -42,6 +43,20 @@ await emit('gallery', {
   pathname: '/gallery/',
   image: `${siteUrl}/december/frames/heart-soul.jpg`,
 })
+
+// Unfurl the selected telescope and framing, even for clients that don't run JS.
+for (const photo of atlas) {
+  for (const view of photo.views) {
+    const route = `gallery/${photo.id}/${view.id}`
+    await emit(route, {
+      title: `${photo.title} · ${view.rig === 'Not recorded' ? photo.catalog : view.rig} — One More Photon`,
+      description: `${photo.caption} ${view.label}. Photography by Dr. Aous Abdo.`,
+      pathname: `/${route}/`,
+      image: siteUrl + view.src,
+      type: 'article',
+    })
+  }
+}
 
 await emit('wallpapers', {
   title: 'Wallpapers — One More Photon',
@@ -94,6 +109,6 @@ await writeFile(path.join(outputRoot, '404.html'), pageHtml({
   pathname: '/404.html',
 }))
 
-console.log(`Generated ${photographs.length + 7} static routes.`)
+console.log(`Generated ${photographs.length + 7 + atlas.reduce((n,p) => n + p.views.length,0)} static routes.`)
 
 await import('./generate-blog-routes.mjs')

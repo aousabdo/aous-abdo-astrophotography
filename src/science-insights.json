@@ -383,5 +383,137 @@
     "explain": "Imagine tipping a round dinner plate away from you. The narrow dimension shrinks with the tilt, while the long dimension hardly changes. A similar projection affects the disks of galaxies. That is why a slender spindle and a much rounder glow can both be spirals, even before we consider differences in their arms.",
     "reveal": "The apparent width of a galaxy depends as much on our viewing angle as on its shape.",
     "sources": []
+  },
+  "cone": {
+    "notice": "Find the pointed gap in the red light.",
+    "explain": "A dense cloud can hide part of a glowing nebula even when it is surrounded by bright stars. The Cone’s outline depends on the backlighting. Nearby, scattered starlight gives the dust a different appearance. Compare the pointed shadow with the softer blue light around the cluster.",
+    "reveal": "The blue haze and the dark cone show two ways the same material can interact with starlight.",
+    "sources": []
+  },
+  "ring": {
+    "notice": "Trace the oval all the way around.",
+    "explain": "Imagine looking through a hollow, glowing shell. Near the edge, a line of sight runs through more emitting material than it does through the middle. That simple geometry helps explain a bright rim, though the real nebula has more structure than a hollow ball. Compare the enlarged view with the full field.",
+    "reveal": "The softer center still shines. The outline alone does not tell us the shape of the shell in three dimensions.",
+    "sources": []
+  },
+  "ghost-jupiter": {
+    "notice": "Look for two distinct edges around the center.",
+    "explain": "The little oval is small enough that an exposure for the faint outskirts can lose detail in the bright center. In this picture, short exposures supply the inner structure while longer ones record the faint glow and the surrounding stars. Compare the two scales to see where the sharp inner rim ends.",
+    "reveal": "Two sets of exposures let the eye follow a faint halo and a much brighter shell in the same photograph.",
+    "sources": []
+  },
+  "ngc5068": {
+    "notice": "Start with the short, bright line across the middle.",
+    "explain": "The bar is easier to see here than the full extent of the spiral arms. Its stars form an elongated pattern across the inner disk. Farther out, light is spread over a larger area, so a small bright patch can be easier to pick out than the faint arm that connects it to the rest of the galaxy.",
+    "reveal": "The most conspicuous structure in this nearly round galaxy runs straight across its center.",
+    "sources": []
+  },
+  "m106": {
+    "notice": "Compare the central glow with the long axis of the disk.",
+    "explain": "A spiral galaxy appears flattened when we see its disk on a slant. Foreshortening crowds structures together along one direction and can make arms seem to merge. Trace the broad sweep at either end of M106 before looking for finer structure in the much brighter light near its center.",
+    "reveal": "Changing the viewing angle of a spiral can change its apparent shape without changing any of its stars.",
+    "sources": []
+  },
+  "whale": {
+    "notice": "Find the faint oval just above the main galaxy.",
+    "explain": "We see the Whale almost edge-on, so a thin band contains light from many different parts of its disk. Dust breaks up that light and gives the edge an irregular outline. The nearby oval is worth a second look: its softer edge distinguishes it from sharp points of light in the foreground.",
+    "reveal": "The Whale’s narrow profile compresses an entire disk into the strip of light below its companion.",
+    "sources": []
+  },
+  "crab": {
+    "notice": "Follow one of the red threads across the pale center.",
+    "explain": "The filaments are gas thrown out by an exploding star. Between them lies a smoother source of light, powered by a rapidly rotating neutron star. Fast particles spiraling in magnetic fields emit a broad spectrum of light. The filaments, by contrast, radiate strongly in particular lines from their atoms and ions.",
+    "reveal": "A shell of glowing gas and a wind of energetic particles share this small patch of Taurus.",
+    "sources": []
+  },
+  "m87": {
+    "notice": "Compare the smooth halo with the pinpoints around it.",
+    "explain": "The light in the broad halo comes from stars too close together on the sky for this telescope to separate. Their combined light falls away gradually from the center. A foreground star, in contrast, has a compact image whose size here is set largely by the optics and the air above the telescope.",
+    "reveal": "The fuzzy boundary of M87 carries information about its stars, even when we cannot count them separately.",
+    "sources": []
+  },
+  "taurus": {
+    "notice": "Trace the boundary between the blue light and the dark lane.",
+    "explain": "Against a rich background, dust can announce itself by hiding distant stars. Against a dark background, the same grains can become visible if they redirect light from a nearby star toward us. The contrast depends on the position of the light source as much as on the amount of dust in the cloud.",
+    "reveal": "Look for where the star field thins out. The gaps help trace the shape of the cloud.",
+    "sources": []
+  },
+  "ngc7822": {
+    "notice": "Look along the long, gently curving rim.",
+    "explain": "An ionized cloud can appear as a luminous arc when we see a layer of glowing gas nearly edge-on. Looking along the layer collects light over a longer path than looking straight through it. A faint region inside the arc could contain less glowing material, or some of its light could be hidden by dust.",
+    "reveal": "The arc maps where the light reaches us most strongly, not a sharp outer boundary to all the gas.",
+    "sources": []
+  },
+  "ngc2403": {
+    "notice": "Pick out the stars with the sharpest edges.",
+    "explain": "Many of the bright points in this image are on our side of the vast distance to NGC 2403. Behind them, patches of blue-white light follow a broader spiral pattern. A patch can contain many young stars and glowing gas, while a single foreground star can appear brighter than that entire region.",
+    "reveal": "Compare the patchy arms with the stars scattered across them. They belong to very different depths of sky.",
+    "sources": []
+  },
+  "comet-r3": {
+    "notice": "Start at the small green glow and follow the faint tail.",
+    "explain": "The bright head is a cloud of gas and dust around a much smaller nucleus. Sunlight and the solar wind can carry material away from the head, so a comet’s tail need not point back along its orbit. Thin clouds washed across the field that morning. Some of the faintest wisps beside the tail belong to our own sky.",
+    "reveal": "The eye follows the tail, but the solid body that supplied it is smaller than this telescope can resolve.",
+    "sources": []
+  },
+  "m83": {
+    "notice": "Find where the two main arms leave the central bar.",
+    "explain": "The central bar is a pattern of stars extending across the disk. Near its ends, the straight feature gives way to two curved arms. Compare the smoother light along the bar with the brighter patches along the curves. Young stars can dominate the light of an arm even when much older stars contribute most of its mass.",
+    "reveal": "The ends of the bar give the eye a starting point for tracing the two arms of the Pinwheel.",
+    "sources": []
+  },
+  "ic1283": {
+    "notice": "Look just outside the red glow for two small blue patches.",
+    "explain": "Hot stars supply enough ultraviolet light to strip electrons from nearby hydrogen. When electrons return to lower energy levels, the gas can emit red light. The neighboring blue nebulae have a different source of light: dust grains redirect part of the spectrum of nearby stars into our line of sight.",
+    "reveal": "In a single frame, light reaches us both from glowing gas and by a detour through dust.",
+    "sources": []
+  },
+  "orion-sword-and-belt": {
+    "notice": "Follow the diagonal from the Horsehead to the Orion Nebula.",
+    "explain": "A wide field makes it possible to compare two very different effects of dust in Orion. The Horsehead blocks light from a glowing sheet behind it. Near the Running Man, dust redirects light from nearby stars. The intervening clouds are faint enough that their outlines change with the choice of filter.",
+    "reveal": "The sharp silhouette in the Belt and the blue haze near the Sword are both signs of dust.",
+    "sources": []
+  },
+  "orion-nebula-running-man-sqa85": {
+    "notice": "Compare the broad fan of M42 with the softer Running Man.",
+    "explain": "M42 owes much of its light to hot stars that ionize gas. Near the Running Man, grains of dust scatter light from neighboring stars. The comparison is easiest in the natural-color view. Switching to an emission-line palette changes the relative brightness of the two regions because it selects a different part of the spectrum.",
+    "reveal": "Two neighboring clouds respond very differently when the telescope picks out narrow bands of light.",
+    "sources": []
+  },
+  "orion-m42-m43-sqa85": {
+    "notice": "Find the dark boundary beside the smaller nebula.",
+    "explain": "A strip of obscuring material separates M43 from the bright fan of M42 in this view. Both contain gas illuminated by young stars. From the photograph alone we cannot tell how much of the apparent separation is a real gap in the gas and how much belongs to the foreground dust that lies across it.",
+    "reveal": "A dark lane can divide two patches of light that belong to the same larger cloud complex.",
+    "sources": []
+  },
+  "running-man-sqa85": {
+    "notice": "Look for the narrow gaps between the blue patches.",
+    "explain": "The scattered light around the stars outlines a figure whose shape is easiest to see in the spaces between the bright patches. Change the palette and the figure changes with it. Filters that isolate only the light of particular atoms leave out much of the broad spectrum of starlight reflected by the dust.",
+    "reveal": "The Running Man is easiest to trace through the places where reflected light is missing.",
+    "sources": []
+  },
+  "orion-trapezium-sqa85": {
+    "notice": "Follow the bright ridge away from the Trapezium.",
+    "explain": "Hot stars in the Trapezium illuminate the face of a denser cloud. At the Orion Bar we see the boundary at a shallow angle, which makes the narrow ridge conspicuous. The bright center and fainter surroundings span such a large range of brightness that shorter exposures help preserve detail in the core.",
+    "reveal": "The Orion Bar marks a boundary between intensely illuminated gas and more sheltered material.",
+    "sources": []
+  },
+  "horsehead-flame-sqa85": {
+    "notice": "Compare the branching lanes of the Flame with the Horsehead.",
+    "explain": "Both structures stand out because dust lies in front of glowing gas. In the Flame the dust divides a bright area into branching patches. In the Horsehead it projects into a more even background, giving one edge a recognizable outline. Change filters to see which parts of that background emit strongly in particular lines.",
+    "reveal": "Different patterns of background light turn dust into fine branches in one place and a strong silhouette in another.",
+    "sources": []
+  },
+  "orion-horsehead-sqa85": {
+    "notice": "Trace the notch under the Horsehead’s muzzle.",
+    "explain": "The profile belongs to Barnard 33, a dense cloud in front of the glowing region IC 434. Along some sight lines the bright hydrogen emission reaches us almost unobstructed. Along others, dust removes much of it. The recognizable outline depends on the position of the luminous gas behind the cloud.",
+    "reveal": "The glowing backdrop is what lets a small dark cloud take on such a distinct shape.",
+    "sources": []
+  },
+  "orion-flame-sqa85": {
+    "notice": "Trace the dark branches toward the middle of the Flame.",
+    "explain": "The bright lobes are parts of a region lit by young stars. Between the lobes, dense dust interrupts the paths of visible photons. Those lanes make the nebula look like separate tongues of flame, even though obscuring material can hide the connections between neighboring bright regions.",
+    "reveal": "The shape that gives the Flame its name owes as much to dark dust as it does to luminous gas.",
+    "sources": []
   }
 }

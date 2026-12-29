@@ -3,6 +3,7 @@ import { createRoot, hydrateRoot } from 'react-dom/client'
 import App from './App'
 import './styles.css'
 import './atlas.css'
+import './exhibition.css'
 
 const root = document.getElementById('root')!
 const story = root.dataset.measure

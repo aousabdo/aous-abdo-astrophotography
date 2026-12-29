@@ -33,6 +33,15 @@ export function FilmPlayer({subject, compact=false}: {subject:string;compact?:bo
   const [index,setIndex]=useState(0),[score,setScore]=useState(subject==='sun'?'celestial':'five')
   const [soundOn,setSoundOn]=useState(false),[silent,setSilent]=useState(false),[failed,setFailed]=useState(false),[playHint,setPlayHint]=useState('')
   const video=useRef<HTMLVideoElement>(null),volume=useRef(.8)
+  const [nearby,setNearby]=useState(compact || !('IntersectionObserver' in window))
+  useEffect(()=>{
+    if(nearby || !video.current) return
+    const observer=new IntersectionObserver(([entry])=>{
+      if(entry.isIntersecting) { setNearby(true); observer.disconnect() }
+    },{rootMargin:'800px'})
+    observer.observe(video.current)
+    return ()=>observer.disconnect()
+  },[nearby,index,score,silent])
   const clip=group.clips[index],notes=videoNotes[clip.id]
   const soundtrack=soundtrackCatalog.films.find(f=>f.film===clip.id&&f.score===score)!
   const src=silent?clip.src:soundtrack.url
@@ -47,7 +56,7 @@ export function FilmPlayer({subject, compact=false}: {subject:string;compact?:bo
   }
   return <div className={`film-player ${compact?'compact':''}`}>
     <div className="film-options" role="group" aria-label={`${subject==='sun'?'Sun':'Moon'} films`}>{group.clips.map((c,i)=><button key={c.id} className={i===index?'selected':''} aria-pressed={i===index} onClick={()=>chooseClip(i)}>{c.label}<span>{c.duration}</span></button>)}</div>
-    <video ref={video} key={`${clip.id}-${score}-${silent}`} src={src} muted={!soundOn} controls playsInline preload="none" poster={poster} aria-label={clip.title} aria-describedby={`caption-${compact?'viewer-':''}${subject}`} onPlay={event=>{document.querySelectorAll('video').forEach(other=>{if(other!==event.currentTarget)other.pause()})}} onVolumeChange={event=>{const el=event.currentTarget;volume.current=el.volume;if(!silent)setSoundOn(!el.muted&&el.volume>0)}} onError={()=>setFailed(true)}>Your browser cannot play this video. <a href={clip.src}>Open the silent film</a>.</video>
+    <video ref={video} key={`${clip.id}-${score}-${silent}`} src={src} muted={!soundOn} controls playsInline preload="none" poster={nearby?poster:undefined} aria-label={clip.title} aria-describedby={`caption-${compact?'viewer-':''}${subject}`} onPlay={event=>{document.querySelectorAll('video').forEach(other=>{if(other!==event.currentTarget)other.pause()})}} onVolumeChange={event=>{const el=event.currentTarget;volume.current=el.volume;if(!silent)setSoundOn(!el.muted&&el.volume>0)}} onError={()=>setFailed(true)}>Your browser cannot play this video. <a href={clip.src}>Open the silent film</a>.</video>
     <div className="film-music-panel"><div className="film-music-heading"><div><p>LISTEN WHILE YOU WATCH</p><strong>Music for the sky</strong></div><button className="film-sound-toggle" onClick={toggleSound} disabled={silent} aria-pressed={soundOn} aria-label={soundOn?'Turn soundtrack sound off':'Turn soundtrack sound on'}><span aria-hidden="true">{soundOn?'♫':'♪'}</span>{silent?'Silent original':soundOn?'Sound on':'Sound off'}</button></div><div className="film-score-options" role="group" aria-label="Soundtrack options">{[{id:'one',title:'Cylinder One',letter:'A'},{id:'five',title:'Cylinder Five',letter:'B'},{id:'celestial',title:'Cinematic · Celestial',letter:'C'}].map(option=><button key={option.id} aria-pressed={!silent&&score===option.id} onClick={()=>chooseScore(option.id)}><small>{option.letter}</small>{option.title}<span>{!silent&&score===option.id?'✓':'↗'}</span></button>)}</div><p className="film-music-hint">Choose a soundtrack, then play. Sound is optional.</p>{playHint&&<p role="status" className="film-music-status">{playHint}</p>}</div>
     {failed&&<div className="film-music-error" role="status"><span>This version could not load.</span><button onClick={()=>{video.current?.pause();setSilent(true);setSoundOn(false);setFailed(false)}}>Play the silent original</button></div>}
     <p className="film-description" id={`caption-${compact?'viewer-':''}${subject}`}>{clip.description}</p>
@@ -60,5 +69,5 @@ export function FilmPlayer({subject, compact=false}: {subject:string;compact?:bo
 }
 
 export function Films() {
- return <section className="films-section" id="films"><header className="section-intro"><div><p className="section-number">WATCH / FIVE SHORT VIDEOS</p><h2>Sun & Moon<br/><em>videos.</em></h2></div><p>The Sun turns, and in the red light of hydrogen it shows its storms. The Moon reveals its terrain. Watch the Sun in hydrogen-alpha, follow solar rotation, explore the lunar surface, and see the raw captures become finished images.</p></header><div className="films-grid">{films.map(group=><article key={group.subject}><header className="film-heading"><h3>{group.subject==='sun'?'Sun videos':'Moon videos'}</h3><span>{group.subject==='sun'?'01 / SUN':'02 / MOON'}</span></header><FilmPlayer subject={group.subject}/></article>)}</div></section>
+ return <section className="films-section" id="films"><header className="sky-heading"><div><p className="sky-kicker">Five short films</p><h2>Sun &amp; Moon</h2></div><p>Watch the Sun turn, follow a lunar crater’s rays, or compare the raw footage with the finished photograph.</p></header><div className="films-grid">{films.map(group=><article key={group.subject}><header className="film-heading"><h3>{group.subject==='sun'?'Sun videos':'Moon videos'}</h3><span>{group.subject==='sun'?'01 / SUN':'02 / MOON'}</span></header><FilmPlayer subject={group.subject}/></article>)}</div></section>
 }

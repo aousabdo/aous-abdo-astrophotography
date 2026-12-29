@@ -364,5 +364,137 @@
     "where": "Leo",
     "topic": "galaxy",
     "lead": "The disks of M65 and M66 meet our line of sight at different angles. Their shapes offer two perspectives on spiral structure."
+  },
+  "cone": {
+    "kind": "Star-forming complex",
+    "where": "Monoceros",
+    "lead": "A dark cone rises into faint red light beneath the blue glow of the Christmas Tree Cluster. Follow the ragged edge of the cloud toward the stars.",
+    "topic": "emission"
+  },
+  "ring": {
+    "kind": "Planetary nebula",
+    "where": "Lyra",
+    "lead": "A blue-green oval with a bright coral rim floats in a dark star field. Switch to the full frame to see how little sky the Ring occupies.",
+    "topic": "planetary"
+  },
+  "ghost-jupiter": {
+    "kind": "Planetary nebula",
+    "where": "Hydra",
+    "lead": "A small, bright turquoise shell sits inside a softer green halo. The view at camera scale puts the tiny size of the nebula in perspective.",
+    "topic": "planetary"
+  },
+  "ngc5068": {
+    "kind": "Barred spiral galaxy",
+    "where": "Virgo",
+    "lead": "A pale central streak runs through an almost round patch of starlight. Small bright knots break up the faint outline of its arms.",
+    "topic": "galaxy"
+  },
+  "m106": {
+    "kind": "Spiral galaxy",
+    "where": "Canes Venatici",
+    "lead": "A narrow golden oval crosses a much fainter outer disk. Look for the subtle change of direction where the spiral arms curl away from the center.",
+    "topic": "galaxy"
+  },
+  "whale": {
+    "kind": "Edge-on spiral galaxy",
+    "where": "Canes Venatici",
+    "lead": "The Whale stretches nearly the width of this crop. A smaller smudge floats just above its mottled edge, close to the bright center.",
+    "topic": "galaxy"
+  },
+  "crab": {
+    "kind": "Supernova remnant",
+    "where": "Taurus",
+    "lead": "Fine red threads cross the pale glow of the Crab. Switch from this close-up to the full C11 frame to find the remnant among the stars of Taurus.",
+    "topic": "supernova"
+  },
+  "m87": {
+    "kind": "Elliptical galaxy",
+    "where": "Virgo",
+    "lead": "A brilliant point sits inside the smooth oval glow of M87. Look past the halo for smaller, more elongated galaxies in the same field.",
+    "topic": "galaxy"
+  },
+  "taurus": {
+    "kind": "Molecular cloud",
+    "where": "Taurus",
+    "lead": "A tall column of brown and black dust splits a field of stars. Near the top, a patch of blue catches the edge of the cloud.",
+    "topic": "dust"
+  },
+  "ngc7822": {
+    "kind": "Emission nebula",
+    "where": "Cepheus",
+    "lead": "A long, dim band of red gas arches over a dark central opening. Look along the lower rim for smaller ripples in the light.",
+    "topic": "emission"
+  },
+  "ngc2403": {
+    "kind": "Spiral galaxy",
+    "where": "Camelopardalis",
+    "lead": "A bright oval of starlight gives way to broad, patchy blue arms. Sharp points of light dot the entire field, even across the face of the galaxy.",
+    "topic": "galaxy"
+  },
+  "comet-r3": {
+    "kind": "Comet",
+    "where": "Inner Solar System",
+    "lead": "A turquoise glow around the comet’s head gives way to a faint tail stretching up and to the right. The Origin collected these frames on April 18.",
+    "topic": "comet"
+  },
+  "m83": {
+    "kind": "Barred spiral galaxy",
+    "where": "Hydra",
+    "lead": "A golden line passes through the center of the galaxy. The blue-white spiral arms start near the ends of that bar and wind around the disk.",
+    "topic": "galaxy"
+  },
+  "ic1283": {
+    "kind": "Emission and reflection nebulae",
+    "where": "Sagittarius",
+    "lead": "A red cloud sits in a rich field of stars. Two small blue reflection nebulae, NGC 6589 and NGC 6590, stand just off the rim.",
+    "topic": "emission"
+  },
+  "orion-sword-and-belt": {
+    "kind": "Star-forming complex",
+    "where": "Orion",
+    "lead": "The wide field traces Orion’s Sword and Belt, from the Running Man and Orion Nebula at upper right to the Horsehead and Flame at lower left.",
+    "topic": "emission"
+  },
+  "orion-nebula-running-man-sqa85": {
+    "kind": "Emission and reflection nebulae",
+    "where": "Orion",
+    "lead": "The Orion Nebula and M43 share the field with the Running Man, where starlight illuminates dust beside the glowing gas.",
+    "topic": "reflection"
+  },
+  "orion-m42-m43-sqa85": {
+    "kind": "Emission nebulae",
+    "where": "Orion",
+    "lead": "This closer view of the Orion Nebula shows its luminous central folds, the dark lane that divides M42 from M43, and the teardrop-shaped glow around M43.",
+    "topic": "emission"
+  },
+  "running-man-sqa85": {
+    "kind": "Reflection nebula",
+    "where": "Orion",
+    "lead": "The Running Man is a reflection and emission complex beside the Orion Nebula. Dust around its stars reflects their light and dark lanes define the figure.",
+    "topic": "reflection"
+  },
+  "orion-trapezium-sqa85": {
+    "kind": "Young cluster and ionization front",
+    "where": "Orion",
+    "lead": "The compact Trapezium region and the bright edge of the Orion Bar sit amid the intricate gas and dust of the Orion Nebula. A shorter-exposure FLT120 stack was blended into the bright core.",
+    "topic": "emission"
+  },
+  "horsehead-flame-sqa85": {
+    "kind": "Dark and emission nebulae",
+    "where": "Orion",
+    "lead": "The Horsehead silhouette breaks the glowing IC 434 curtain. Beside it, dark branches cross the bright Flame Nebula, close to the bright star Alnitak.",
+    "topic": "dust"
+  },
+  "orion-horsehead-sqa85": {
+    "kind": "Dark nebula",
+    "where": "Orion",
+    "lead": "Barnard 33 rises in silhouette against the luminous background of IC 434. Below it lies the reflection nebula NGC 2023.",
+    "topic": "dust"
+  },
+  "orion-flame-sqa85": {
+    "kind": "Emission nebula",
+    "where": "Orion",
+    "lead": "The Flame’s bright lobes are broken by dark dust lanes. The bright star Alnitak sits near the upper edge of the crop.",
+    "topic": "emission"
   }
 }
